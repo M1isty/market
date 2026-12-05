@@ -1,0 +1,3321 @@
+{
+ "updated": "2026-12-06 05:57",
+ "sources": [
+  "鉅亨 台股",
+  "鉅亨 頭條",
+  "鉅亨 國際股",
+  "鉅亨 美股",
+  "鉅亨 區塊鏈",
+  "經濟日報 證券",
+  "工商時報",
+  "CMoney",
+  "富途",
+  "Google 加密",
+  "動區動趨",
+  "鏈新聞",
+  "吳說區塊鏈",
+  "Odaily",
+  "Cointelegraph",
+  "The Block",
+  "Decrypt",
+  "金十數據",
+  "Google 台股",
+  "Google 美股",
+  "CNN Investing",
+  "Morningstar",
+  "TradingView 加密",
+  "TradingView 美股"
+ ],
+ "quotes": [
+  {
+   "sym": "TWSE:IX0001",
+   "name": "台股加權",
+   "price": 40963.46,
+   "chg": -2.57
+  },
+  {
+   "sym": "TAIFEX:TXF1!",
+   "name": "台指期",
+   "price": 40698,
+   "chg": 0.04
+  },
+  {
+   "sym": "DJ:DJI",
+   "name": "道瓊",
+   "price": 50760.79,
+   "chg": -0.77
+  },
+  {
+   "sym": "SP:SPX",
+   "name": "S&P 500",
+   "price": 7297.07,
+   "chg": -1.47
+  },
+  {
+   "sym": "NASDAQ:IXIC",
+   "name": "那斯達克",
+   "price": 24186.7792,
+   "chg": -2.37
+  },
+  {
+   "sym": "NASDAQ:SOX",
+   "name": "費城半導體",
+   "price": 9362.482,
+   "chg": -6.4
+  },
+  {
+   "sym": "TVC:NI225",
+   "name": "日經 225",
+   "price": 59944.51,
+   "chg": -2.7
+  },
+  {
+   "sym": "HSI:HSI",
+   "name": "恒生指數",
+   "price": 22272.52,
+   "chg": -1.17
+  },
+  {
+   "sym": "TVC:VIX",
+   "name": "VIX",
+   "price": 21.66,
+   "chg": 17.4
+  },
+  {
+   "sym": "TVC:US02Y",
+   "name": "美2年債殖利率",
+   "price": 4.806,
+   "chg": -1.54
+  },
+  {
+   "sym": "TVC:US10Y",
+   "name": "美10年債殖利率",
+   "price": 5.016,
+   "chg": -1.51
+  },
+  {
+   "sym": "TVC:DXY",
+   "name": "美元指數",
+   "price": 104.945,
+   "chg": -0.1
+  },
+  {
+   "sym": "FX_IDC:USDTWD",
+   "name": "美元/台幣",
+   "price": 33.036,
+   "chg": 0.38
+  },
+  {
+   "sym": "NYMEX:CL1!",
+   "name": "WTI 原油",
+   "price": 83.15,
+   "chg": -1.43
+  },
+  {
+   "sym": "TVC:GOLD",
+   "name": "黃金",
+   "price": 3795.04,
+   "chg": 1.64
+  },
+  {
+   "sym": "BITSTAMP:BTCUSD",
+   "name": "比特幣",
+   "price": 43571.78,
+   "chg": -4.06
+  }
+ ],
+ "items": [
+  {
+   "src": "Odaily",
+   "cat": "crypto",
+   "title": "测试网恢复在线，ApeChain原生收益漏洞补丁已部署至测试网Blue",
+   "url": "https://www.odaily.news/zh-CN/newsflash/543304",
+   "t": 1796507756
+  },
+  {
+   "src": "TradingView／PANews",
+   "cat": "crypto",
+   "title": "ApeChain原生收益漏洞补丁已部署测试网Blue",
+   "url": "https://www.panewslab.com/zh/articles/01a24833-fc33-75cc-9fd9-f862227ff9fa",
+   "t": 1796507690
+  },
+  {
+   "src": "Odaily",
+   "cat": "crypto",
+   "title": "某巨鲸从币安提取约8.76万枚HYPE",
+   "url": "https://www.odaily.news/zh-CN/newsflash/543303",
+   "t": 1796507617
+  },
+  {
+   "src": "Odaily",
+   "cat": "crypto",
+   "title": "某巨鲸2小时内分6笔从币安提取约8.76万枚HYPE，价值约493万美元",
+   "url": "https://www.odaily.news/zh-CN/newsflash/543302",
+   "t": 1796507592
+  },
+  {
+   "src": "Odaily",
+   "cat": "crypto",
+   "title": "MSTR 24小时下跌10.2%",
+   "url": "https://www.odaily.news/zh-CN/newsflash/543300",
+   "t": 1796506587
+  },
+  {
+   "src": "The Block",
+   "cat": "crypto",
+   "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+   "t": 1796506288
+  },
+  {
+   "src": "Odaily",
+   "cat": "crypto",
+   "title": "Kalshi申请上线预测市场，竞猜话题能否登上《纽约时报》纸质版头版通栏标题",
+   "url": "https://www.odaily.news/zh-CN/newsflash/543297",
+   "t": 1796505921
+  },
+  {
+   "src": "BigGo 財經",
+   "cat": "crypto",
+   "title": "沉睡17年比特幣錢包甦醒，50枚BTC轉出、早期挖礦獎勵再掀波瀾",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oSjRwVzlWS2c0RjUtUXJ4bjNROWt3UTA2NHFUNmxiVFgwbFRQRzBXQlNrSVJXLWZzS1padzlULTBxbFMwS1R4alR5S1lQMmxrWkdsc25Mak5FUzd0Q3FySzhicWt0RVZOUmI4QjF1dm5zMmtyQjZGZktR?oc=5",
+   "t": 1796505900
+  },
+  {
+   "src": "Odaily",
+   "cat": "crypto",
+   "title": "HUT 8过去24小时向FalconX转入3268枚比特币，价值约1.43亿美元，可能用于出售",
+   "url": "https://www.odaily.news/zh-CN/newsflash/543294",
+   "t": 1796505528
+  },
+  {
+   "src": "CMoney",
+   "cat": "tw",
+   "title": "(HYUG)持股明細總覽 | CMoney美股ETF",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GQXBqdXN6dGxJb1lwMm9hNjYzS2xWa1owd2FFTEhBenZOVzV2eGtqVEctWnl3WFJyaEdFYm9Dd1VrUVBhWTNiaWxGU2JiOWFhcFpMT2puaHI?oc=5",
+   "t": 1796505140
+  },
+  {
+   "src": "Yahoo新聞",
+   "cat": "tw",
+   "title": "台股成績單出爐！被傳產耽誤的AI材料卡C位 上漲16.28%超強",
+   "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxONjlSazhSbzdtQWM0TWdPQWFra2RNaHZKSF9xbzlZQTlqaEVGUHlBZnFFU2tJX21uWkFEa1pYYXRDVW5yWThvRUNiQXBfWGU5NUFia1NQTExWc2lPVXFKWENBNkNEWFlKQXJybG9kQjlZWW5RT09mRHg2MlBEWUZaVzkxa2hXZnBSeGN5bTR0MGwtQUhjOWpVOEdTT0pWOEJzbGt3RXlNdHRvcnUxOWE3aFpxdWM4MUxaVDFONE80X3BRckVhQXFYOWZ1Z0tpVG01YlpGWW44RFpUWjhqVmFLeHFKdGJuTGRnWDZkTklHMHRYZWhtNlNOS0k0OFhzTGQ1Y000ZU05UVBGSk14R0R2aFVtbERvcERDbUlVVmJ0OU9ZQzhiTWZ1bWRjS0htZTQwOUN2Mkw5WmZ3MTA1d05teXRpWFNKRTJRcW1wcldXQXBYMGM3VEx1ZlhTcXBFUQ?oc=5",
+   "t": 1796504700
+  },
+  {
+   "src": "CMoney",
+   "cat": "us",
+   "title": "美股公用事業逆風翻紅、全球能源版圖震盪：選舉、AI泡沫與伊朗戰火正改寫電力市場",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xLUpaLUxhVEJyWFVtRmVpZHVUOERLRC1aSHFLWEU1cVprQlVfV0hwRXc5aFNtNXVhcHlzQkJlTFdWMFNncmNrUUIyWXhXYmlqX2RtaXRKLUo?oc=5",
+   "t": 1796504444
+  },
+  {
+   "src": "CMoney投資網誌",
+   "cat": "crypto",
+   "title": "【即時新聞】比特幣重挫引發保證金追繳！川普媒體與科技集團(DJT)緊急補繳2500萬美元",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObk5ZeE5JZ2tvbmZkeldQUUxZRjZJV2d1WmM2X3FRaUYzX2RHbzkyczJyMFZzMXpmWFBTZ3pLVXRwcWZzVU9FLXZCelRhMVUtZllha2lfcVlPRWJ3OEpWa2U3TS1Oa01DdnVlelhmRUZaZWtvSmNTdVZudXIzeXV6RzBwT2dtelh3QlpQUGhZWWw?oc=5",
+   "t": 1796503889
+  },
+  {
+   "src": "Odaily",
+   "cat": "crypto",
+   "title": "多只美股下跌，IBIT下跌10%、BITO下跌10%",
+   "url": "https://www.odaily.news/zh-CN/newsflash/543290",
+   "t": 1796503230
+  },
+  {
+   "src": "TradingView／cnYES",
+   "cat": "crypto",
+   "title": "盤中速報 - COMP大跌33.47%，報11.25美元",
+   "url": "https://news.cnyes.com/news/id/6681741?utm_source=tradingView&utm_medium=RSS&utm_campaign=content",
+   "t": 1796502919
+  },
+  {
+   "src": "經濟日報",
+   "cat": "tw",
+   "title": "密碼安全受威脅　Anthropic、OpenAI加速升級防護",
+   "url": "https://money.udn.com/money/story/123398/9922699",
+   "t": 1796502640
+  },
+  {
+   "src": "經濟日報",
+   "cat": "tw",
+   "title": "胡德堡13死槍擊案兇手遭行刑隊槍決　美軍65年來首度執行死刑",
+   "url": "https://money.udn.com/money/story/5599/9922698",
+   "t": 1796502625
+  },
+  {
+   "src": "大公文匯網",
+   "cat": "crypto",
+   "title": "市場震盪/比特幣跌穿4.1萬美元52萬人爆倉- 經濟",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QanVRZ3BTc19LUVJUbHIwaGFlYXJkZndmcDJQSGhCVEhzckpXWGwzSDJEZ2Z5dHg1bjdYT3MzZDdXVVE5SlZybTZkQU5za0VTcm5hUERuemdzZlZLbEhJNktqYmhVSHBIcFFhZDFIaEYzOEVY?oc=5",
+   "t": 1796502346
+  },
+  {
+   "src": "CMoney投資網誌",
+   "cat": "crypto",
+   "title": "AI衝擊、比特幣暴殺、401(k)被當提款機：美國「數位資產風險三連擊」浮現",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZFVVODZQLVM4UW5KWVk4VnllOXBVdGx0V3BZbkdJOTV6QzlaWGJhbDF1Ukl1dmZwYzZqdFhiQVNxSTlmZER5bjU3N0JxQVQ3WTJrQ0dtY05rdXpTX0ZsQ2FaNjgwQ0ZvalVkMV9qN1F6X1lKZjg3dkp6NnVGVHk1N1BsczhfZGpqWXNqWENB?oc=5",
+   "t": 1796500830
+  },
+  {
+   "src": "591新聞",
+   "cat": "tw",
+   "title": "房市迎曙光？國泰建設：股市資金活水有望挹注",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE93cllMTHBJRmh3bUhlU2pWT2h2ZFF5ejd5ckY5VmRYMnNsdjF0QUxwSmFVOTVmWG9ydzA5a21nTno5VUYwOHNfS0NB0gFPQVVfeXFMUGtYQjJQdVFRck1Dc1FwYWZVa0RDYl9uSWhIUHY4V2VlUFM3SnRnQ0E2OG9Mamp4Q3BGZ1EyTFFwb3Ryb1JfTjJ0X21fT0xISQ?oc=5",
+   "t": 1796499912
+  },
+  {
+   "src": "Odaily",
+   "cat": "crypto",
+   "title": "约4.14亿美元早期比特币区块奖励发生转移，涉及189笔50枚BTC奖励",
+   "url": "https://www.odaily.news/zh-CN/newsflash/543280",
+   "t": 1796499396
+  },
+  {
+   "src": "CMoney",
+   "cat": "us",
+   "title": "BSR Real Estate Investment Trust Units (BSRT)損益表歷史明細 | 財務報表 - CMoney 美股股市",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42U3JQeUxia0d1UEpKRDNwcWxBUFV6TWU1SnVqb1Qwb2lzdWNKRGpEZFdjbWk1ZmRfT2NMWVM5NzB5RGIxOWdEZnVRdThMc3RYRmpzaW9R?oc=5",
+   "t": 1796499290
+  },
+  {
+   "src": "TradingView／PANews",
+   "cat": "crypto",
+   "title": "数据：早期矿工转移189笔50 BTC区块奖励，价值约4.14亿美元",
+   "url": "https://www.panewslab.com/zh/articles/01a247b3-43bb-7517-b087-056d1f201099",
+   "t": 1796499254
+  },
+  {
+   "src": "The Block",
+   "cat": "crypto",
+   "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+   "t": 1796498781
+  },
+  {
+   "src": "Odaily",
+   "cat": "crypto",
+   "title": "单日清算额创纪录，加密借贷协议清算超6.3亿美元",
+   "url": "https://www.odaily.news/zh-CN/newsflash/543279",
+   "t": 1796498335
+  },
+  {
+   "src": "TradingView／PANews",
+   "cat": "crypto",
+   "title": "数据：加密借贷协议单日清算超6.3亿美元，创纪录",
+   "url": "https://www.panewslab.com/zh/articles/01a247a4-7d82-7767-9cd1-da27a1dd48ba",
+   "t": 1796498286
+  },
+  {
+   "src": "Yahoo股市",
+   "cat": "tw",
+   "title": "歷史強勢股常具高ROE 專家提醒實施庫藏股恐失真",
+   "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOQWY1Wjc3R1dQaG1DNFRacExjRUt6eW1QeTJDYXZuZ2FlSTBMSWI2OGJRdXU1dDFCSzZuRXdjall6MENxYm1GM2h2dV9FbkRiMzVYQW1yUU56enRuUzlqaF82LXFPd29mZ1lGTmttaUkwdGZPU2s5VHVUbV80U0U1Y3VHUEFMQlp4QWJZUTVaN3dzRGM5MEluYUNJanU5VzhIVnJ6OUhyY3poa3JQSUJIcjhTdTZ5dU9EekpObVVmd3lKVEtfNlJpWnd6d2ljMjc0RkNfWjNxREQ1YlVzMFFic3IwWkFCbE1WbXl0Q2k5dU4wVVZ1VXdxbUpNMGZyR04xYUpEWlJLcG5IWWNRUVgwRHJ0TFM0WkNnVTlUZmZuOU84QzZkRkVrWTVfNE9XRTIzQWp6elNiMFdQZkZIRU9aWUxCTlcyWTJmQnBpVmtKc04?oc=5",
+   "t": 1796497870
+  },
+  {
+   "src": "Odaily",
+   "cat": "crypto",
+   "title": "BMNR 24小时下跌10.7%",
+   "url": "https://www.odaily.news/zh-CN/newsflash/543278",
+   "t": 1796497827
+  },
+  {
+   "src": "工商時報",
+   "cat": "tw",
+   "title": "2027台股八大投顧唱旺- 日報",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mR0ZYdDdzM2g2YTJlMHJXazgwMUtyRlhfOWxadWN2VnpEcnBIUWp2TmU4QzRwYnI3am9ZWG1oT0JzSUk1b0RkY2pSTHA0WE5RckhFbWZURWVhUklIUE1Z?oc=5",
+   "t": 1796497200
+  },
+  {
+   "src": "工商時報",
+   "cat": "tw",
+   "title": "AI熱退潮舊經濟英股創高- 日報",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jNFY0TkJRODBHeUFfazlhYkZCT2VMS2ozU2RNbGZINXRjbV9vTlBGeDZBbUtIZFNZUHZ1SkFtRThBUlNjLUlCVU1kTi1HRmZ1Tlp5VzV6TUJJM2NtYkZr?oc=5",
+   "t": 1796497200
+  },
+  {
+   "src": "工商時報",
+   "cat": "tw",
+   "title": "林鈺凱︱資金輪轉中小型股接力衝- 日報",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jYXdORDB5eFdRSVB3UHJaekUyQ0JtdHhNbEdGYmZLVWdZc0dMbGt2MEh0eHpRLUJ4bzhZWWFoenNJUEZGMnFiZk96TEY3amlMQmttUllGM3VjT2o2dk9F?oc=5",
+   "t": 1796497200
+  },
+  {
+   "src": "工商時報",
+   "cat": "crypto",
+   "title": "謠言發威比特幣失守4.2萬美元- 日報",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBScU5CUG9iUy1Tb0d6VWh5MHJXUGwtUHUyZWRra1V1T0FJbkxfVDFhRTVpXzZ5UlVqV1FDcmtSbkNLMjEtVHk3TnEwYUE4S0VONFdzLUo3RnlZNkhMSXFJ?oc=5",
+   "t": 1796497200
+  },
+  {
+   "src": "工商時報",
+   "cat": "us",
+   "title": "AI疑慮再起美股皆墨- 日報",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JNEZtU0pvb1g2aEJHNTgtVHJ2Rl93VlhLZF9yeFNHTUdHMUpRblh5Z2dVSDE1VU1WSjFPUWI3MFBfZGZjMExUa0UyUjRFS1luRElGRVh1N3BjS3FuQmp3?oc=5",
+   "t": 1796497200
+  },
+  {
+   "src": "CMoney投資網誌",
+   "cat": "us",
+   "title": "【即時新聞】國際油價重挫拖累美股能源類股，德州太平洋土地(TPL)11月暴跌逾18%！",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRUlHMU5zNHlpUW9tQnlTbW4tbjQ3ZUxISno4SHlQYmRIcWZ5cE1JQzhSbVhWM0xoNjZRR1cyZHZLNm9BekF3dWM4ajJadVYxMGFidGtIaHpJNzc3N2Rhd2NES09NdmU3Q1E2LWlLMnpLVjJLLWQ4QjIyVUlRSEZzb0JiWTVxbEVrWGttQldBZ1U?oc=5",
+   "t": 1796496769
+  },
+  {
+   "src": "經濟日報",
+   "cat": "tw",
+   "title": "輝達內控出現重大缺失 季報延後 也要查台灣出貨",
+   "url": "https://money.udn.com/money/story/123398/9922574",
+   "t": 1796495642
+  },
+  {
+   "src": "經濟日報",
+   "cat": "tw",
+   "title": "川普再揮關稅大棒 警告未赴美設廠企業恐面臨300%關稅",
+   "url": "https://money.udn.com/money/story/5599/9922687",
+   "t": 1796495426
+  },
+  {
+   "src": "TradingView／Reuters",
+   "cat": "us",
+   "title": "OpenAI 和 Anthropic 加快了防範密碼學攻擊的步伐",
+   "url": "https://tw.tradingview.com/news/reuters.com,2026:newsml_L4T47G04Z:0/",
+   "t": 1796495289
+  },
+  {
+   "src": "UDN",
+   "cat": "us",
+   "title": "經濟日報社論／美股邁入23小時交易 台灣的挑戰",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xUTN3OE14eHR5aFgwYnFvUW1SZFIybmR3a1VvZ1RyLXY3X0RkYV82eFpDcEdCVDdVd0Y5eVBEUnBQemJ2RHV2U1hBTzVGR3M3VDYtd2Fn0gFWQVVfeXFMT0UzcmNpaTQ0UXN3dUpmekZqRnBZNzg2dWVaem02WWFHOTluWFB2LUNfOG1tWlNLUWp5Q2ZBN25sdG1wdktPQ05LSXhfNG9QVXY5S0s2ZlE?oc=5",
+   "t": 1796495274
+  },
+  {
+   "src": "經濟日報",
+   "cat": "tw",
+   "title": "費半4日重摔6.4% 衝擊 AI 股信心 本周聚焦 Fed 決策、博通財報和通膨數據",
+   "url": "https://money.udn.com/money/story/123398/9922555",
+   "t": 1796494914
+  },
+  {
+   "src": "CMoney投資網誌",
+   "cat": "crypto",
+   "title": "AI 量子威脅引爆「加密末日」焦慮：比特幣崩 50%，華爾街資金大逃殺？",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVmhZMnRvTTdIYlhlWF8yUUJKM3N5WUdOU0E3QURlWUs2OXdSeVl3bFFBWHJLdmRlY3Byc0RhY2R4WGxXTkNZRGM2VzdVNlBGeVZvRDF5dGEzYzZ0Slo4dE9VRjNxLVlDNE10d3RhWHBOMGR2MGZzTU5aWlRjVGFMcEtvQkNMUUFlbDNuQ0tB?oc=5",
+   "t": 1796493620
+  },
+  {
+   "src": "CMoney投資網誌",
+   "cat": "crypto",
+   "title": "【即時新聞】川普警告AI威脅加密技術，比特幣(BTC-USD)重挫逾25%創最慘單週表現",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObmxjWEJhUFFkRWw5dTBQbGN0ekJ0eG4wS25pdWM5dm82enp6TkhhNGVVTDVkbXBKankxVDVEQkZscFFKalZwQTBkcUw0U0s4eW1vckVNdjFzV29zdV8zSTJ2Rkh3ZkFYZmNOVGVENnViWFF5WGZCdlM3d2g0ZWM2ZF9pdzNEcVNjTF9hb2lqRHE?oc=5",
+   "t": 1796493086
+  },
+  {
+   "src": "經濟日報",
+   "cat": "tw",
+   "title": "英軍情六處首長示警AI威脅升高　籲西方與中國建立危機熱線",
+   "url": "https://money.udn.com/money/story/5599/9922684",
+   "t": 1796492726
+  },
+  {
+   "src": "TradingView",
+   "cat": "crypto",
+   "title": "数据：比特币12月4日收盘价45,316美元，首次跌破已实现价格",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FMXNVOTdqQzBIdU1EUHhIYkdYUHJRb1dZb3ZlTWYyT19McUtKVnJuTHk2Q2FxR0g2cC1jZjkxUjJmZlg4MU9yRUtMbnl5WFpjZ2wtMjNQNHUzYzg5bTM3bXVmeVRDUQ?oc=5",
+   "t": 1796492176
+  },
+  {
+   "src": "動區動趨",
+   "cat": "crypto",
+   "title": "比特幣反彈站回 4.4 萬美元：自 4.07 萬低點漲 8%",
+   "url": "https://www.blocktempo.com/bitcoin-rebounds-above-44000-after-breaking-below-41000-okx-low/",
+   "t": 1796492116
+  },
+  {
+   "src": "TradingView／PANews",
+   "cat": "crypto",
+   "title": "数据：7140枚BTC从未知钱包转至Coinbase Institutional，价值约3.17亿美元",
+   "url": "https://www.panewslab.com/zh/articles/01a24742-06cf-7350-82b0-6dc7ca7136e3",
+   "t": 1796491834
+  },
+  {
+   "src": "TradingView／PANews",
+   "cat": "crypto",
+   "title": "数据：5130枚BTC在未知钱包间转移，价值约2.28亿美元",
+   "url": "https://www.panewslab.com/zh/articles/01a24741-eca4-7398-b942-c6a7c5f1b2bf",
+   "t": 1796491827
+  },
+  {
+   "src": "CMoney",
+   "cat": "tw",
+   "title": "UNH 聯合健康集團- 健護股逆勢抗跌！IDEXX暴漲23%、Regeneron回勇CMS「CRUSH」新規成最大隱憂- 股市爆料同學會",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TNjVOT0NTNWdmMXVaTXZUdE9jckpKSzZkRklJSHREMWFjZlRwX3p4SGwycXFWczdqcVdLbXZkanBkdDhZbUkyZVZ3TjlGN1JxU2VQdlRkUng?oc=5",
+   "t": 1796491022
+  },
+  {
+   "src": "Yahoo新聞",
+   "cat": "tw",
+   "title": "台股4萬點保衛戰！八大行庫單日砸252億護盤 臻鼎、台光電等13檔被內資盯上",
+   "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxOelZwS0FDZEgxWEVWaHNhWG1jb3VxTVMzV29ab3NwQ0NRcW1HY24yMWtEYjJpZ1ZXbmoxXzY2dE1CYnc0akd4LXpyTDdFRXQtNDR3WVVZM1BOMDZzdXJVeEU0a2RXbEJwUVJIUmhtaHlnV0tkS3hQRmNCUmtlQUVXSU9Hb3BHTnVHdDdUWW85X1dmTUpMZjFiRVNwNFdZaXJCck4xOHdkMnlkY2dGMjdfYWRWNU13M0pVeGJPZVpKT1ExTG9Vek1LRWE1MU1NblVmUkV5STdXN0FoX0pGYjhtV1NrYXR3dEQxZ2pxWXdHOV9abVpZcVl0UjA4X3otLVUzNmhFY1otTUM3ZkkxYjYtQnVQODVvdENPVG5ydlRpOU5oV002ang5VlhBX19KYm0tSkV2c3JlSTcxMzJpeDZiWGpCdDlWbnl5Q1pjR19vZS1qRzgzaklvU3d3MVB3MkF3amNES05ENjBNdzBPbk1STndQVEpRZzNpY2xqbGZZZDRfOTZQUk1tX0xvQW9sR0syTF9wT2FfY3g4VnJOWC1lQkJWTU5rLUhHZHNBQWMtX1VhMUFyZnUyMk1WOA?oc=5",
+   "t": 1796490065
+  },
+  {
+   "src": "Decrypt",
+   "cat": "crypto",
+   "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+   "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+   "t": 1796490062
+  },
+  {
+   "src": "CMoney",
+   "cat": "tw",
+   "title": "【即時新聞】Alphabet(GOOGL)高層減碼持股套現，羅賓漢董事砸1500萬美元狂掃買進！",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9scGdySk1GUDBSYk0wOVhvVE1DaFRGVzBlR1FydFUycndUa2syNXRvQlhFRnFLdTlCbkxzZkRNTWxIMk5obWktNEJYQnRRQy1ZT0ZiRmc1QWI?oc=5",
+   "t": 1796489509
+  },
+  {
+   "src": "經濟日報",
+   "cat": "tw",
+   "title": "黃仁勳去留…左右台韓競爭格局",
+   "url": "https://money.udn.com/money/story/5599/9922640",
+   "t": 1796489361
+  },
+  {
+   "src": "經濟日報",
+   "cat": "tw",
+   "title": "260次回答不知道、不記得 黃仁勳赴眾院閉門作證逐字稿曝光",
+   "url": "https://money.udn.com/money/story/123398/9922642",
+   "t": 1796489288
+  },
+  {
+   "src": "經濟日報",
+   "cat": "tw",
+   "title": "輝達執行長黃仁勳 將三度赴國會作證",
+   "url": "https://money.udn.com/money/story/123398/9922644",
+   "t": 1796489249
+  },
+  {
+   "src": "經濟日報",
+   "cat": "us",
+   "title": "美股回檔只是修正 不致崩盤 | 國際專欄 | 專欄",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01YWdXdzZHa19ESFNrRUFPcE5MbzctZzQtR1RkWUVVLThCTTAxYWlQdUhtZFBGaVBNWGktSG9TY21rTkxvSEhWbnRZU3d2U2NZUTJsTU9fM1dWZw?oc=5",
+   "t": 1796489229
+  },
+  {
+   "src": "The Block",
+   "cat": "crypto",
+   "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+   "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+   "t": 1796489196
+  },
+  {
+   "src": "經濟日報",
+   "cat": "tw",
+   "title": "Fed 本周調升利率1碼已成市場共識 美明年升息次數盯兩大指標",
+   "url": "https://money.udn.com/money/story/5599/9922593",
+   "t": 1796488641
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "crypto",
+   "title": "盤中速報 - 比特幣現金大跌23.26%，報150.8美元",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5yZTJzdVJHVUZkMU9HRFl3TTNwNUljNDB3ZXFxZ0ZUQ29aZFlqZHNKSUEtYkNZSGZHS24wOVVwVnp4azZrMVA0eF9hQWs4Tnc?oc=5",
+   "t": 1796488599
+  },
+  {
+   "src": "經濟日報",
+   "cat": "tw",
+   "title": "亞洲投資人上班可以買！ 美股23小時交易 催動商機",
+   "url": "https://money.udn.com/money/story/123398/9922595",
+   "t": 1796488528
+  },
+  {
+   "src": "UDN",
+   "cat": "us",
+   "title": "亞洲投資人上班可以買！美股23小時交易催動商機| 全球財經| 全球",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BS0FHVWQxbXFlOFlMdnFxZXBMVy1nV0h5bWtESkNSVGdsVkhqTWFYaTNGS3U5Vm5rOUdkNUl0MWZNTFJ3RHh1S2VQajU5Y0RM?oc=5",
+   "t": 1796488528
+  },
+  {
+   "src": "經濟日報",
+   "cat": "tw",
+   "title": "驚！比特幣摜破4.2萬美元",
+   "url": "https://money.udn.com/money/story/5599/9922598",
+   "t": 1796488436
+  },
+  {
+   "src": "經濟日報",
+   "cat": "tw",
+   "title": "OpenAI：上市前拚衝高營收",
+   "url": "https://money.udn.com/money/story/5599/9922596",
+   "t": 1796488431
+  },
+  {
+   "src": "經濟日報",
+   "cat": "tw",
+   "title": "錢滾錢滾錢真好用？富豪不賣股理財術 散戶跟進",
+   "url": "https://money.udn.com/money/story/5599/9922548",
+   "t": 1796488405
+  },
+  {
+   "src": "經濟日報",
+   "cat": "tw",
+   "title": "早知道就分散配置...年輕世代重押科技股挨「熊」掌",
+   "url": "https://money.udn.com/money/story/5599/9922546",
+   "t": 1796488351
+  },
+  {
+   "src": "經濟日報",
+   "cat": "tw",
+   "title": "想搭上 AI 成長列車 歐洲富人怎麼做？",
+   "url": "https://money.udn.com/money/story/5599/9922547",
+   "t": 1796488309
+  },
+  {
+   "src": "經濟日報",
+   "cat": "tw",
+   "title": "1分鐘看世界／三星擬收購美冷卻系統商 有望成韓企最大海外併購",
+   "url": "https://money.udn.com/money/story/5599/9922537",
+   "t": 1796488260
+  },
+  {
+   "src": "TradingView／PANews",
+   "cat": "crypto",
+   "title": "伊朗里亚尔跌破300万兑1美元，限制8家加密交易所银行提款",
+   "url": "https://www.panewslab.com/zh/articles/01a246fc-0d75-70b5-8570-c847bfbc6daf",
+   "t": 1796487248
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "crypto",
+   "title": "Brink聯創澄清：比特幣哈希簽名軟分叉相關提案不涉及凍結未遷移BTC",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIdTd3QWZpNm0yeGgxV2pqODBjMHl2YmU2bU1nRHlLQzBzVDhmazFZeFc1Zkl5YnBodzVZYzRzV3RtTzdTUlVKTjdZOGI4ZVU?oc=5",
+   "t": 1796486908
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "crypto",
+   "title": "某比特幣早期礦工已累計激活並轉移8850枚BTC，價值約3.78億美元",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA0bXRBYlltcXI3cXJjWDZPT2U1YWNQNjdxUEdxYUhNZ0N3Mk45S0NvZW1sZFVFOHJ4VDF0VE1IZmFHNGlCWDZ4a21wNA?oc=5",
+   "t": 1796486875
+  },
+  {
+   "src": "TradingView／cnYES",
+   "cat": "crypto",
+   "title": "盤中速報 - LayerZero大跌20.05%，報0.67美元",
+   "url": "https://news.cnyes.com/news/id/6681735?utm_source=tradingView&utm_medium=RSS&utm_campaign=content",
+   "t": 1796486734
+  },
+  {
+   "src": "TradingView／cnYES",
+   "cat": "crypto",
+   "title": "盤中速報 - 文件幣大跌19.19%，報0.38美元",
+   "url": "https://news.cnyes.com/news/id/6681733?utm_source=tradingView&utm_medium=RSS&utm_campaign=content",
+   "t": 1796486733
+  },
+  {
+   "src": "TradingView／cnYES",
+   "cat": "crypto",
+   "title": "盤中速報 - 波卡幣大跌18.88%，報0.48美元",
+   "url": "https://news.cnyes.com/news/id/6681734?utm_source=tradingView&utm_medium=RSS&utm_campaign=content",
+   "t": 1796486733
+  },
+  {
+   "src": "TradingView／cnYES",
+   "cat": "crypto",
+   "title": "盤中速報 - Arbitrum大跌21.45%，報0.09美元",
+   "url": "https://news.cnyes.com/news/id/6681732?utm_source=tradingView&utm_medium=RSS&utm_campaign=content",
+   "t": 1796486732
+  },
+  {
+   "src": "TradingView／cnYES",
+   "cat": "crypto",
+   "title": "盤中速報 - AAVE大跌17.01%，報72.3美元",
+   "url": "https://news.cnyes.com/news/id/6681729?utm_source=tradingView&utm_medium=RSS&utm_campaign=content",
+   "t": 1796486730
+  },
+  {
+   "src": "TradingView／cnYES",
+   "cat": "crypto",
+   "title": "盤中速報 - INJ大跌27.34%，報4.499美元",
+   "url": "https://news.cnyes.com/news/id/6681730?utm_source=tradingView&utm_medium=RSS&utm_campaign=content",
+   "t": 1796486730
+  },
+  {
+   "src": "TradingView／cnYES",
+   "cat": "crypto",
+   "title": "盤中速報 - Worldcoin大跌18.76%，報0.18美元",
+   "url": "https://news.cnyes.com/news/id/6681728?utm_source=tradingView&utm_medium=RSS&utm_campaign=content",
+   "t": 1796486729
+  },
+  {
+   "src": "TradingView／cnYES",
+   "cat": "crypto",
+   "title": "盤中速報 - 雪崩代幣大跌14.21%，報5.14美元",
+   "url": "https://news.cnyes.com/news/id/6681727?utm_source=tradingView&utm_medium=RSS&utm_campaign=content",
+   "t": 1796486729
+  },
+  {
+   "src": "TradingView／cnYES",
+   "cat": "crypto",
+   "title": "盤中速報 - 萊特幣大跌18.94%，報31.37美元",
+   "url": "https://news.cnyes.com/news/id/6681725?utm_source=tradingView&utm_medium=RSS&utm_campaign=content",
+   "t": 1796486728
+  },
+  {
+   "src": "TradingView／cnYES",
+   "cat": "crypto",
+   "title": "盤中速報 - 阿拉貢大漲21.55%，報0.1196美元",
+   "url": "https://news.cnyes.com/news/id/6681726?utm_source=tradingView&utm_medium=RSS&utm_campaign=content",
+   "t": 1796486728
+  },
+  {
+   "src": "TradingView／cnYES",
+   "cat": "crypto",
+   "title": "盤中速報 - Ethena大跌12.96%，報0.08美元",
+   "url": "https://news.cnyes.com/news/id/6681724?utm_source=tradingView&utm_medium=RSS&utm_campaign=content",
+   "t": 1796486726
+  },
+  {
+   "src": "TradingView／cnYES",
+   "cat": "crypto",
+   "title": "盤中速報 - 艾達幣大跌14.92%，報0.1163美元",
+   "url": "https://news.cnyes.com/news/id/6681723?utm_source=tradingView&utm_medium=RSS&utm_campaign=content",
+   "t": 1796486725
+  },
+  {
+   "src": "TradingView／cnYES",
+   "cat": "crypto",
+   "title": "盤中速報 - LINK大跌16.49%，報6.947美元",
+   "url": "https://news.cnyes.com/news/id/6681722?utm_source=tradingView&utm_medium=RSS&utm_campaign=content",
+   "t": 1796486723
+  },
+  {
+   "src": "TradingView／cnYES",
+   "cat": "crypto",
+   "title": "盤中速報 - 波場幣大跌8.69%，報0.2555美元",
+   "url": "https://news.cnyes.com/news/id/6681721?utm_source=tradingView&utm_medium=RSS&utm_campaign=content",
+   "t": 1796486723
+  },
+  {
+   "src": "TradingView／cnYES",
+   "cat": "crypto",
+   "title": "盤中速報 - Sui大跌14.62%，報0.53美元",
+   "url": "https://news.cnyes.com/news/id/6681720?utm_source=tradingView&utm_medium=RSS&utm_campaign=content",
+   "t": 1796486722
+  },
+  {
+   "src": "TradingView／cnYES",
+   "cat": "crypto",
+   "title": "盤中速報 - UNI大跌14.33%，報3.56美元",
+   "url": "https://news.cnyes.com/news/id/6681719?utm_source=tradingView&utm_medium=RSS&utm_campaign=content",
+   "t": 1796486722
+  },
+  {
+   "src": "TradingView／cnYES",
+   "cat": "crypto",
+   "title": "盤中速報 - 狗狗幣大跌22.95%，報0.04218美元",
+   "url": "https://news.cnyes.com/news/id/6681718?utm_source=tradingView&utm_medium=RSS&utm_campaign=content",
+   "t": 1796486722
+  },
+  {
+   "src": "TradingView／cnYES",
+   "cat": "crypto",
+   "title": "盤中速報 - NEAR大跌20.68%，報2.566美元",
+   "url": "https://news.cnyes.com/news/id/6681717?utm_source=tradingView&utm_medium=RSS&utm_campaign=content",
+   "t": 1796486721
+  },
+  {
+   "src": "TradingView／cnYES",
+   "cat": "crypto",
+   "title": "盤中速報 - 幣安幣大跌17.17%，報412.4美元",
+   "url": "https://news.cnyes.com/news/id/6681716?utm_source=tradingView&utm_medium=RSS&utm_campaign=content",
+   "t": 1796486721
+  },
+  {
+   "src": "TradingView／cnYES",
+   "cat": "crypto",
+   "title": "盤中速報 - 大零幣大跌13.52%，報776.8美元",
+   "url": "https://news.cnyes.com/news/id/6681715?utm_source=tradingView&utm_medium=RSS&utm_campaign=content",
+   "t": 1796486720
+  },
+  {
+   "src": "TradingView／cnYES",
+   "cat": "crypto",
+   "title": "盤中速報 - 瑞波幣大跌11.75%，報0.7081美元",
+   "url": "https://news.cnyes.com/news/id/6681714?utm_source=tradingView&utm_medium=RSS&utm_campaign=content",
+   "t": 1796486720
+  },
+  {
+   "src": "TradingView",
+   "cat": "crypto",
+   "title": "盤中速報 - 比特幣大跌17.42%，報42,210美元",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CdDIyNXpHQlA2bXlfN053OHRqRGtQeDZGNlZrWGlhMkx1MURCQWxvRWpJdTFTUldRV0dZN3I2VUZaVmhfcjNsd0R3eFF5My1aaUpvd0VkSVo1UWRfRTBuX296TFU?oc=5",
+   "t": 1796486718
+  },
+  {
+   "src": "Yahoo新聞",
+   "cat": "us",
+   "title": "美股好消息最多SpaceX 進補台廠衛星7雄",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOSGlyT3JEaDMxd080cFJ1ODFIZ2FkSW5FZ2lWMGJwWThKUjJNbTNfY0hvM0hfLTBFTVpaX2dyLUlqTmlNcFRxdTBoX3R3bmJmbXQzMGdnV284dGJYTzRfSzFqY2RnT2JYYjVqMUNoVnpIV19vdENfd1p1Y1I2YlZaVmR2bnpYTkhPWTJ3M3dNU09ieHlGVjdpQ01vWkJmdnQ3MmpZUEI0emFZOEx6NFNsNWY3LVMycWNXYzI5VVdPZ0RyNWpDNm90Y0gtaE5Cb3BoYW5wOVZuRE5keks4UGQ4THpRZEdLZERfMzJCdWw0OXY5YnlJRUZTdXRVUWRWRVVNVmg4VFJB?oc=5",
+   "t": 1796486700
+  },
+  {
+   "src": "Decrypt",
+   "cat": "crypto",
+   "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
+   "url": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
+   "t": 1796486462
+  },
+  {
+   "src": "經濟日報",
+   "cat": "tw",
+   "title": "CBS：輝達核心夥伴偉仕佳杰有中國政府持股、與解放軍有關連",
+   "url": "https://money.udn.com/money/story/123398/9922654",
+   "t": 1796486071
+  },
+  {
+   "src": "TradingView／Reuters",
+   "cat": "us",
+   "title": "埃里克·特朗普加入一家專注于“特殊情況”的紐約對沖基金——《金融時報》",
+   "url": "https://tw.tradingview.com/news/reuters.com,2026:newsml_L4T47G04F:0/",
+   "t": 1796485447
+  },
+  {
+   "src": "經濟日報",
+   "cat": "tw",
+   "title": "胡德堡13死槍擊案經過17年　美軍準備槍決凶手",
+   "url": "https://money.udn.com/money/story/5599/9922648",
+   "t": 1796484984
+  },
+  {
+   "src": "Yahoo股市",
+   "cat": "tw",
+   "title": "美股震盪價值股逆勢突圍 專家倡跨國分散配置抗通膨",
+   "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNM21BU3p5ZEQ1UEtlLTFwaUU4QV9fdnNXNmd3cG1rRy1XdUl4amhjYWFJcS1hajRZQkcycWNwZE5jR3E0YzdtM2o0c1dBdDhaMEJfWXhCNXRKMkMwa0dfSF9PRFZZTVJGLWxiMlRCbklKb0hjMVV0R1ltRVlzZ1gxWVVoeGxBaUJwN1Z3anlkU0dVQUZkb0lPRGtIcG5CYkx0WjU1TFM5ek1qb3luNlozT3pyTDBscFpneFIzMEJteUdmd0ZWU2JxX0RjUVR3bkNSN2d0LUFhNVVVc1VBVXZ3dk5oQk5TeTIyckczQnVNX3FVcGE4RnUtSmF1enJkbTlMQ1dZWmUybGkyemtoR0k2QXcyU1A2OU5lNV8xTHU1dGVQQ2tXNHVWNmE1azZydXdYSWZSc1FXNkJhSXpGOF9sdXg1dnNtUGpmaU40STNBS1hSVVJQSGw1eFY4d21rTS1TMld4ODJKY3d0NE80MU13SA?oc=5",
+   "t": 1796484913
+  },
+  {
+   "src": "Moomoo",
+   "cat": "crypto",
+   "title": "$比特幣 (BTC.CC)$",
+   "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQMm5fVGFlTmRVRWZIclR1RWJpOWljdkdkeV9WNzJsbDRMWVl6LXJ4QWxtQ1Y3UElSczRBVnM1WlVJMEN3bnQwb1J4X1VHNHZheHo3SWFkR1pqRVROdUNfZ1FiakZVVDAtU3h4VHp0ZjlwbVBfeEh5YlN3MVVnU2NSLXUzanhfZVdJQlRZYWFsemJ5OWtpNFJlNUhGQXlUV2xrXzdNcW1kM1hYcGtaVmJEU1hGNi1obEZtWkw1SWZNdEtEXzRtWEpOaWdvWW53N0k5UGtMMkxBV3ZqR1NRNUZsdkFKbEktTzBjV1F0Nm5ZNEFGLU15SzNPZVZ5WFcyN29VS3g3SG9qSTdiMEhfaUQteWEwYjNjUldleG1hZUZ3TWxhU1RpbkRRQmhlNWsweXRQZjQybDNkRDRrdlVNZy1KQWpkT1pPenZXcEFaUWFxSVROQXQwQ2xDcXlVV1dhMGhZZmlpRkZFZ0twVnQtSjh1ZFlPb084NHZ1aGlTVEh0dGxVeDlvNmFLRjlkUGVhVEw0cTRuZ3A5NFhuOXBTaTlmY2VwOEp2dw?oc=5",
+   "t": 1796484784
+  },
+  {
+   "src": "經濟日報",
+   "cat": "tw",
+   "title": "路透：川普媒體才剛質借 秒遇比特幣崩盤 慘遭追繳2,500萬美元保證金",
+   "url": "https://money.udn.com/money/story/123398/9922590",
+   "t": 1796483488
+  },
+  {
+   "src": "UDN",
+   "cat": "crypto",
+   "title": "路透：川普媒體才剛質借秒遇比特幣崩盤慘遭追繳2,500萬美元保證金| 全球財經| 全球",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrQWJBWnlrUGMtdVZBRTc1a0VEUlNaTVNKTFlrU0Z0TUduZmNQaGNfa2hNSXozREVHeERtLUlRbThDNnVWSVJnM042WEJra3Fn?oc=5",
+   "t": 1796483486
+  },
+  {
+   "src": "經濟日報",
+   "cat": "tw",
+   "title": "台股擂台／挑戰者「統一 e 起發」陳立委 本周挑禾伸堂、達發",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ITFhib2Eyc0VhajBYNUhMeDR3SkJzUHRpX2tKXzRsQjZCVXpFUUtLUHA3U18ycGlzNVBfQzRDRW4tN2lmYWJ0MHZ5UGU1ZUdCMkxKeEdCb2kzOHZa?oc=5",
+   "t": 1796482828
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "us",
+   "title": "大日本印刷砸430億日圓建玻璃基板新線2028年啟用、2030財年量產",
+   "url": "https://news.cnyes.com/news/id/6681697",
+   "t": 1796482810
+  },
+  {
+   "src": "經濟日報",
+   "cat": "tw",
+   "title": "台股擂台／挑戰者「股市軒昂」張嘉軒 本周選台燿、信紘科 | 台股擂台 | 證券",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfbXUwWVo1UnNlRUxqUktsMTlRc1Bzd2RERW9hdlp1bU5WZm5ybUJ1U3BDY0p5U2E3RlZEZEZsTk53d2dBOFJzcHUyOUFWY0tQOUxLaFlsd1EzMFRv?oc=5",
+   "t": 1796482684
+  },
+  {
+   "src": "非凡新聞台",
+   "cat": "us",
+   "title": "AI利空連環爆 美股4大指數全收黑費半跌6%",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HZk1idncycm5BQ3pmN1pXblpTSHctVWQ3dmdDVTlnWFctSVE2NXBsZXVpV2tSbzRJWllwTGYwVFhaQm5ibGgzSWhYbE1YVXN2M1oxdnlCdk50MmV2?oc=5",
+   "t": 1796482541
+  },
+  {
+   "src": "Yahoo股市",
+   "cat": "tw",
+   "title": "「10兆俱樂部」再添一員！「這檔」11月營收年增49.33％創同期新高 AI需求助攻Q4續旺",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPR3QyWXQ1TkxfSHlHUlFfd2VmQ2xZeDl1R19Ia1pXOE91YkdYajFKS2NrVDcybEFqR2lMM05JeGpkaEJSYmdWV2dDU1VLVWJkZzhLMTBubVdKUDJoQk9KOFdlSkRkb3EtcjliZFdXVjFWZXl4RXdqQ2gxNkc2N2h1Nzdld0JCZFFlb1M5N2o0cG9KOFBaWllQV0VfZEJ4bW5ORWJXWHBaeU5WRl9VQ0xSaU5qVTR6YmI4elhKZWFaWkNhODh1aFlMZTZkNFJXRU1wd3NrdFhSOVZZWmRwZnZSX0dTQThaVkVSZVc4Nklwc19vRVpYYjJULVQwc21JV2JnQl9ORVc0ZkZaRDUtblB5SQ?oc=5",
+   "t": 1796481900
+  },
+  {
+   "src": "TradingView／Reuters",
+   "cat": "us",
+   "title": "埃隆·馬斯克的父親埃羅爾因疑似輕微中風在羅馬住院",
+   "url": "https://tw.tradingview.com/news/reuters.com,2026:newsml_L4T47G047:0/",
+   "t": 1796481505
+  },
+  {
+   "src": "經濟日報",
+   "cat": "tw",
+   "title": "台股 ETF 科技類型表現帶勁 台新臺灣 IC 設計單周漲逾12%",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wTV9GUEJ6anRiM3Njend6ajJnMTBUeEZGRDN4d3lIeWxwWWRQdUs0bHBFbnZyRG9uaDJLMjg3bmpJR3pjcGNGVjA3dU0yaVU0RmFzVmxiOF9od9IBX0FVX3lxTE0yY3AxV0ZXdXd2anZ3MzcxNWJzZWhTeUk0Sjlha00tQWMxTUR4Nm9ocVZFWktqYUFLRmRKSVk0UF93d3VkblhYa3dMWVFmRGVlZWtLSnBHMXZwUmVZZVl3?oc=5",
+   "t": 1796481428
+  },
+  {
+   "src": "Cointelegraph",
+   "cat": "crypto",
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1796481060
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "us",
+   "title": "巴西首輪電池儲能招標選出93案近3GW、預計2028年起供電",
+   "url": "https://news.cnyes.com/news/id/6681693",
+   "t": 1796481011
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "us",
+   "title": "歐盟對中國製輪胎課反補貼稅正新、建大、南港中國廠合計稅率28.72%",
+   "url": "https://news.cnyes.com/news/id/6681692",
+   "t": 1796481011
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "買比特幣想分散風險？彭博專欄：你可能只是繞路押注AI",
+   "url": "https://news.cnyes.com/news/id/6681151",
+   "t": 1796481006
+  },
+  {
+   "src": "經濟日報",
+   "cat": "us",
+   "title": "資安族群成近期話題 美股題材熱炒",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxb3NzSFJJY0NhcTZNNnUtTm9pRmx4OFo4aTQ4elB1MTVWWnk0b3plckxiMElQbkRKUWlyaWhodVVvZF9rX0FPclZCWXgyeWUwTGxxOUd5ZDBkd9IBX0FVX3lxTE01S1ZyMThabVN4bDF2cVJhaWNrZFBDaDEzY3Rtd0k2czdnWUxPRzQ0X2Nzd05rcHZrOElIZjdBbDlaLS1LVUJ4LXlGMUVXZE5BU3lzb2FMZW0xejVkUUNZ?oc=5",
+   "t": 1796480979
+  },
+  {
+   "src": "三立新聞",
+   "cat": "crypto",
+   "title": "比特幣續跌 重挫13.8%至4萬1399美元",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5udWJJLURyUkZzTnlfVkhqWFprU1Q2aDc5SW45QTI1aVozNDRFdXhxN2gzNkhrQWRrRGZ4TGlhMF94S0VRT21zUDVnSQ?oc=5",
+   "t": 1796480813
+  },
+  {
+   "src": "Cointelegraph",
+   "cat": "crypto",
+   "title": "Binance announces post-quantum upgrade for blockchain security",
+   "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1796480580
+  },
+  {
+   "src": "商傳媒",
+   "cat": "us",
+   "title": "美股高股息ETF逆勢大漲近30% 績效狠甩標普500",
+   "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNXzljWHFxc1JaZlhmN29ybTVVQnNIU2I0Rjc2MVBkSkd0c0JnUDk0TG5TQmJiQmlyYkZtODVWTHBfeThra3dQYy1INUt3ekdpVnFKbGdCcGY2NHVkdDF6WjhCcEYwekFOQWxlVDQ1Z0trM1F6eFZlaFRvaEdOcHhvSXRtdDRRYzdaWE1TeFR1MkVjd0twZ1d0eWMtVTJJVDZmWEdrWWpzUnJCbmpjUi1ZbTZsUmtOSGVGeVhCdGlLMlRSYXJSSU90ZnRoc2lxS2QzLUJFTDF4OXJUX3lTQjZRS0ROZUhaTmI3V0ppNHhCSjdDS1hhdmhuQlJ6Z3pGMDRPLXJsRHVoRVpXbjBrZnc4RFZyUmxpZTlqcGRSNkMzOXNpQjFJei10NmJJaEtYNnBtMnc?oc=5",
+   "t": 1796480267
+  },
+  {
+   "src": "TradingView",
+   "cat": "crypto",
+   "title": "分析师：预计比特币本轮回调将在3.8万美元见底",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KVXJZRWVXWmEzdHVUSlRkY2hqX241bWpBZFVMUWI3SkNNUjBGWVJweWJjR2VDajBGejRlMnBKRG9SakRwVlNoWXZWTDlDNm8tbjU2YlM3TVZPbmUxSEtteDdHR2ZUUQ?oc=5",
+   "t": 1796479968
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "crypto",
+   "title": "Strategy比特幣持倉浮虧擴大至288.8億美元",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1WQ1N2SEEzeGJSZURQY2l4TWI2cmV5akpLZ2t4OEVPM2ZHc1FZM1RlMTB0MmN0Y1NJaWpVT0RqOTB3QUVta2JDcGk1TQ?oc=5",
+   "t": 1796479506
+  },
+  {
+   "src": "Decrypt",
+   "cat": "crypto",
+   "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
+   "url": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
+   "t": 1796479264
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "比爾蓋茲示警AI已跨越危險門檻！未來重大網攻恐每周發生、人類工作恐剩不到10%",
+   "url": "https://news.cnyes.com/news/id/6681517",
+   "t": 1796479203
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "旺季反常延長！東南亞貨櫃海運熱度延續數月",
+   "url": "https://news.cnyes.com/news/id/6681668",
+   "t": 1796478757
+  },
+  {
+   "src": "TradingView",
+   "cat": "crypto",
+   "title": "Galaxy Research称其比特币恐惧与贪婪指数已降至历史最低水平",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MckM0dzVYS3lIVGM2aFdXVjRWM1pQUmRuQmR6dDB0a3FiMzhpdDFKTGoyQ3BrdDBIc1d0dGdrUmdROXI0U3JMRTZ4Z2FXQWkwdnRMMlZIeGtHWkJfNFNXV1JoaHZXUQ?oc=5",
+   "t": 1796478344
+  },
+  {
+   "src": "動區動趨",
+   "cat": "crypto",
+   "title": "黃仁勳安全許可遭撤銷，能源部長稱暫無恢復計畫",
+   "url": "https://www.blocktempo.com/jensen-huang-security-clearance-revoked-when-he-left-nvidia-wright/",
+   "t": 1796477674
+  },
+  {
+   "src": "動區動趨",
+   "cat": "crypto",
+   "title": "比特幣跌破 4.1 萬美元，24 小時重挫 2 成",
+   "url": "https://www.blocktempo.com/bitcoin-breaks-below-41000-down-twenty-percent-ether-whales-move/",
+   "t": 1796476998
+  },
+  {
+   "src": "鏈新聞",
+   "cat": "crypto",
+   "title": "橢圓曲線 彙整",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jZ0ZOVlBTSGYwdHBITUNERUtQdmFKUUFpN29hX283UnFCZmdPT2V6Yk5BMG9leEFNcVQyVG9mbGtaT2dYSmh2U3FCWVdKYjQ0OTRNT21BUzc4V3BGSVE1SUl0VEk5aGQ3b3hJ?oc=5",
+   "t": 1796476947
+  },
+  {
+   "src": "TradingView／Reuters",
+   "cat": "us",
+   "title": "比特幣暴跌13.8%至41,399美元，以太幣重摔15.07%至1,275.44美元",
+   "url": "https://tw.tradingview.com/news/reuters.com,2026:newsml_L6T47G041:0/",
+   "t": 1796476759
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "英法密談要烏克蘭打到2029年？「秘密通話紀錄」引爆外交風波、俄羅斯怒召英法大使",
+   "url": "https://news.cnyes.com/news/id/6681441",
+   "t": 1796476202
+  },
+  {
+   "src": "鏈新聞",
+   "cat": "crypto",
+   "title": "P-256 被破解跟比特幣有關嗎？一次看懂橢圓曲線三層結構",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rYWlfa2t5M1pGY0NQS0R4RmVNTks0VUlzWWRLVXJUbWhsc0lVU2VOYWw4ZXdwRTlSMlJDWXVCTm9pUFNqWnJxeXdBa09UYkJUYW8yeEVlb2lreXhCbVkwazN6VUZPNkdhUFdWaHA3dmZjZHE0?oc=5",
+   "t": 1796475650
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "us",
+   "title": "鎧俠斥19億日圓取得北上廠鄰地明年整地、用途未定",
+   "url": "https://news.cnyes.com/news/id/6681662",
+   "t": 1796475607
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "us",
+   "title": "三星驗證4奈米CPO光引擎光電整合邁入收發測試",
+   "url": "https://news.cnyes.com/news/id/6681661",
+   "t": 1796475607
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "us",
+   "title": "幣安啟動千萬美元抗量子計畫先強化冷錢包、資助區塊鏈升級",
+   "url": "https://news.cnyes.com/news/id/6681660",
+   "t": 1796475606
+  },
+  {
+   "src": "Morningstar",
+   "cat": "us",
+   "title": "Smart Investor: Top Dividend Stocks, Lessons From Nvidia and Weak Jobs Dampen 2027 Rate Hike Calls",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQLUFXc3RrcXpxOC15ckdNVnZTUUJNdmNvczNXd0JJamZ1SllsTW9nVHozdlRsYzlZLXk2ZnNOOXQ2N0xNdnZRVWJ4N1RnTG5vc3ZqanZnMVlPak1ud196cFFGWjNpeTRGZUFHZ1llNW44dklWRkw5Wm0tTThJVTFfaXNjWUZzLTBIQUxHaFIzczdLbGF0alRFNUxCcXJkM3NQRGprd1lxdklTODhPYlN1aWtlSkU5ZFplOHFkVTVyWmU?oc=5",
+   "t": 1796475600
+  },
+  {
+   "src": "動區動趨",
+   "cat": "crypto",
+   "title": "USDT 對台幣漲破 33.7 元，幣託、MAX 同步走高",
+   "url": "https://www.blocktempo.com/usdt-taiwan-dollar-rises-above-337-at-bitopro-and-max/",
+   "t": 1796475284
+  },
+  {
+   "src": "Morningstar",
+   "cat": "us",
+   "title": "Motor Oil (Hellas) Corinth Refineries SA | MHZd | Stock",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NTElCTlVyNXlWeDBYcmNpb2pTbGZzWkVoMzJ5R0Z0c1F3S2szUDBidUNRZk1ub0Z3TXRVMjA5NDVKLUZIaEppUk8yN0JJRDFYTGt0QWlDQWk3V2RpMmo4UndZWnNaNkwtZ2paTllQcnQxTkFwNk5rcHUyNGo?oc=5",
+   "t": 1796474886
+  },
+  {
+   "src": "鏈新聞",
+   "cat": "crypto",
+   "title": "比特幣晚間再跌至約 4.2 萬美元，24 小時爆倉 41 億美元",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01U2RUdWR1VzlaSjUzVUduVXBtbk9DM0lmYml4RF9jWHM2Z1lCUjlETElDM3FIVUpLaU4yM055Qm00YTl4QzVBN0dMTkpmZlo5bVFEaFFvWXhQVEdVc1NQVnA2c1YtUFdTT01Yd3NtQ0c?oc=5",
+   "t": 1796474836
+  },
+  {
+   "src": "動區動趨",
+   "cat": "crypto",
+   "title": "Arkham 否認遭駭：搬幣的是早期礦工，不是中本聰",
+   "url": "https://www.blocktempo.com/arkham-denies-label-hack-says-patoshi-coins-moved-by-miner/",
+   "t": 1796474575
+  },
+  {
+   "src": "TradingView／Gelonghui",
+   "cat": "us",
+   "title": "美國駁回因加速問題要求召回220萬輛特斯拉汽車的請願",
+   "url": "https://www.gelonghui.com/live/2796085",
+   "t": 1796474139
+  },
+  {
+   "src": "TradingView／Reuters",
+   "cat": "us",
+   "title": "美國駁回了因加速問題要求召回220萬輛特斯拉汽車的請愿",
+   "url": "https://tw.tradingview.com/news/reuters.com,2026:newsml_L4T47G03P:0/",
+   "t": 1796473848
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "股票套牢3~5成不敢看？大戶私下都在做這招！分析師公開「小資金期貨避險術」：不砍股票也能把錢賺回來！",
+   "url": "https://news.cnyes.com/news/id/6681655",
+   "t": 1796473812
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "年底紅包行情沒了？分析師大膽預言：還會再破底！關鍵「這點位」沒站穩前，快留5成現金保命！",
+   "url": "https://news.cnyes.com/news/id/6681654",
+   "t": 1796473812
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "crypto",
+   "title": "GCSA洞察: 從GCSA實測披露到Binance安全提醒, 共同築牢行動端加密資產防線",
+   "url": "https://news.cnyes.com/news/id/6681653",
+   "t": 1796473808
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "「我一個字也不信」！共和黨重砲質詢黃仁勳 川普力挺遇考驗",
+   "url": "https://news.cnyes.com/news/id/6681133",
+   "t": 1796473804
+  },
+  {
+   "src": "動區動趨",
+   "cat": "crypto",
+   "title": "聯準會下週升息機率逾 9 成，比特幣一度跌到 4.2 萬",
+   "url": "https://www.blocktempo.com/fed-december-rate-hike-odds-cpi-warsh-bitcoin-falls-42k/",
+   "t": 1796472625
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "長鑫科技傳量產32Gb DDR5晶片！搶攻AI伺服器市場、挑戰三星與SK海力士",
+   "url": "https://news.cnyes.com/news/id/6681412",
+   "t": 1796472605
+  },
+  {
+   "src": "商傳媒",
+   "cat": "us",
+   "title": "巴菲特指標衝上238%刷歷史新高 美股敲響估值警鐘",
+   "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNZ0p2a2JmOFJEOThxZGVoLXduTTNqek1kQUZJOVEybkU4dnRCbEY1UWd5SmxodHl3TjdrRVR5UmRXUnNtcGFIQ0NrOW1laS1fcVhJUG9KcTJQWnpZTTVSMTNlMFdPUVRpeWRzdXptbDBEVUlPQThYSzhoSTJZUzFTNFF3b2IxRHU3NUVfb0E3cVhTeU11RHNTX1hKSDUyR1RZdDEyV0dnbHh4cXJ3YjJGZ3hVUHBLV00xaloyM0x4X3BNaFcyemFCQVBnR2toM2dzQ3dzZ3l0aGIxQUZTYk5rUXFfQUFqeFpFeTdiRi1PSWIwQURaMnNsblRPQURhdGVmOFpRREpOa2R2VnNUVjZuZExQbkc5QXVQNDRwR2s1ZVhCYjlJN0tLY2d0Wmh0bl9LMmYtTmJqbHhDMnVoeEVFZDM4MUU0UXdTSVNjOExyaWZJeUFoZmhzMzhQdw?oc=5",
+   "t": 1796472420
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "crypto",
+   "title": "今日已有75個沉寂近17年的比特幣地址被激活，合計3750枚BTC",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1CaUE0V3Zubm5razdzZlNkY1JQaGlyUTlyTUlfOXJxQmJZaVc0UFNZWE1MVXpyTFJfSzhfWi13OWw3MFJvZ0c3OTMySQ?oc=5",
+   "t": 1796472374
+  },
+  {
+   "src": "Yahoo新聞",
+   "cat": "tw",
+   "title": "下週台股反彈？「國家隊在顧」完整名單來了 狂掃13檔績優股",
+   "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNSHYxaEhkUk9aYkowa0dndDZ3YkFZbjgtUDE3V1B2ZzRNQnRhQVFVMG84OVE1dlBXSGZLWlNTVm9ZWWRRRkhUOXNTdFJ2SnhFcEljR3BPMVVtOVVBZkJVUmZ2SVBsbUJ2Q0dWUjEtN3N1VDVQdzlXVGFySWg5NlJuWGpFanF3cE9HRFl0dVdQajlGUlRSWFVCY1RYSW41VndCS0s1ZEVsOU4ta3RhQ0MzbGZjUjRsN0hqbEVDWTVJb0NWaTFZZG5FQ1hMZUdTdEtqMUxCek1Zd20tZW01WXBEbUs4MUlrZlg0TmR3UXRKUS1kTXl2dUJiZWd3REszdTgtcDJyeEk1WDVqTDlscTBhSF9qcVd6ZHUwWVpMaVR2YlJQX0VEMHFEMXFEQ0VGM0RnRzlaTUtlSGFMSFR4dERKWG16ZDlVdDZfZUk4STZfZWNvZnlYNnUxTWs1cnhxcU1fVUQ1VFprNmNqVzhXZWc?oc=5",
+   "t": 1796472277
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "大立光(3008)股價7,460元→4,425元，套牢族還有救嗎？分析師吐真言：很難！想解套必看「這關鍵價位」",
+   "url": "https://news.cnyes.com/news/id/6681641",
+   "t": 1796472026
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "ASIC成長將海放GPU！創意、發哥、世芯誰最委屈？徐紹軒算給你看：PEG僅0.21！「這檔千金」拉回年線閉眼撿！",
+   "url": "https://news.cnyes.com/news/id/6681640",
+   "t": 1796472025
+  },
+  {
+   "src": "TradingView／Reuters",
+   "cat": "us",
+   "title": "曼吉奧內請求美國法官對殺害首席執行官一案判處不超過25年的刑期",
+   "url": "https://tw.tradingview.com/news/reuters.com,2026:newsml_L4T47G03B:0/",
+   "t": 1796471622
+  },
+  {
+   "src": "TradingView／Reuters",
+   "cat": "us",
+   "title": "NHTSA結案約220萬輛特斯拉汽車意外加速缺陷申訴",
+   "url": "https://tw.tradingview.com/news/reuters.com,2026:newsml_L4T47G039:0/",
+   "t": 1796471604
+  },
+  {
+   "src": "TradingView／Gelonghui",
+   "cat": "us",
+   "title": "格隆匯快訊",
+   "url": "https://www.gelonghui.com/live/2796069",
+   "t": 1796471449
+  },
+  {
+   "src": "Yahoo股市",
+   "cat": "tw",
+   "title": "台股暴跌失守4萬1｜新聞事件整理與重點摘要",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45U0pKdzItLWY3V1JnUG1zUEFCdGxManVRLVh4V01FMnc5YldYdXFfNkZEaXFJeWg1OWJGbElpTVdkRTlGcjdrSHZ4a29Ja1VFLWVIS1gxR19sNFdlWDZaTHJQZUVYWkpZd216QnU2aUxzczZJaHpjbWx6NXJCQTQ?oc=5",
+   "t": 1796471286
+  },
+  {
+   "src": "動區動趨",
+   "cat": "crypto",
+   "title": "萊爾富百元發財卡抽台積電：226 萬整張股票只有 2 名",
+   "url": "https://www.blocktempo.com/hilife-lucky-card-tsmc-stock-lottery-two-winners-tax-odds/",
+   "t": 1796471046
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "營收速報 - 2026年12月5日台股大型公司11月營收一覽（新增12家）",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE95SWtPWEh4ZzNlWGpuSkx4SWdMalhRU1ppUFQtTVdJQkstX3Y1cl9LdktKU21KSDAyZUd0Z2VBT1kyUkl1cmhLaHcxSUhlZjQ?oc=5",
+   "t": 1796470891
+  },
+  {
+   "src": "Facebook",
+   "cat": "crypto",
+   "title": "加密貨幣的恐慌😱敘事還在繼續，雖然一堆人出來講說加密技術被破解只是無稽之談，現在根本沒證據證明AI已經有能力被破解，但價格止不住啊😱",
+   "url": "https://news.google.com/rss/articles/CBMitwZBVV95cUxNQlR4NHExVm0wemxuSmo0N2hVdDZBUENXeFZTWU9yaFhDdTg3YUkwdGdVZDlwQzBCdjZTZnVNaVFVMHRSTUd2bTMtXzNkeGFuTGs4X25KbTY0d3Rxb2ExQ2plRDJVSk1YaFNCTi00YWdwZ2JFWkp4MERaSGZIczBKNk1tNkY5MU40ZzZ1dTloanYzVnU5dEtjanN2ZTdHTmVHV2NyZUFhQTNWUWdkOFdmSFJvZEJwU1lkSVU2M0hrbVlIWFl3eUVLZWVIRVFTdzFONHpDZ1JEc3dHZ3V0UU5NYmItRHhRYVF1SHBGd0ZpSVlFYW5GNWZkY2N6NUNzWnF4SGJIbnhzT0xnTS1XbW1LVC1rV1V5QkJIcllKV2xER3NwQVQ5N1dXYmFYNnFxeTAzdkFQUm5WQ2E4Wlo0aEpoZkU4TU9YYWx6RkZOaFBKQmE5UkF2RWZsUFRiTk5DUGd4djMyMUZ5RTg2UlI3eTRaaUMxckU4bG1ZdlYxYVg4bFJEYzh2Y2FFeGpaN09PTXlkazNCV185ak43WURVaUNLanRCZ196OXdMUF9zRFlzVW5JckRWMDNjYXZQWlM2RFRiWFN0UzRhSmEyS0RrMW80X1M4V0YzQndMWUE2MG13OUdKQ3RhNjlrRkJGU0k1eWxENzRJamI2UkhaeFI0RFQ5bEF2V3NzeDJWN1NBXzNtMndQU1V4cThHNExwRnRpNzBfRUs4VDFXUjRCOXFxNGVTTjFEWV91aWF3azhrZ2VLTkpTMDNicHJBUFVEQ2kxSk1jRk9nNzlwLWxvcEVDcVVITnJKMDhKcHpOTU42b2Fmck00Yko4S1Ffbk45NkpaelRoMm5nWE4zV0pZd25BdFQ3RTNfenZQYzRVSUNxcnNGQnVKRk1xdkQycmR0RWJqVjVTcjg4SFhUakszVWdsdE5zRTVyemVMT3hvNWpSb0hmREk2U2o3djRqVU1zcXlSZ2NXVHk2a0k4U2haMmczU3UyVncwMWtnRzg0MU1QSHFCczlwRFZuRjRKeXhFTnpfaU96MWhLQ3NxVk5NSzZwb0dkY3dRb3ByWXJTdTFjdTlTOS0xZWxXTnd3?oc=5",
+   "t": 1796470213
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "福建隧道起火事故 遇難者家屬：大巴司機自行脫身 未通知乘客",
+   "url": "https://news.cnyes.com/news/id/6681630",
+   "t": 1796470016
+  },
+  {
+   "src": "Yahoo股市",
+   "cat": "us",
+   "title": "護國神山除息倒數台積電12月9日最後買進日聯準會12月10日凌晨3點宣布利率美股23小時交易12月7日起！中油油價連12凍創歷史紀錄！｜投資早知道",
+   "url": "https://news.google.com/rss/articles/CBMiqwZBVV95cUxQOG9XOTd1aDBGRXhnVTJaUzcwU1cydFd0aGZFZGdEcmQ5OGZiQzBjczZONmM0eW0xczVid3pwREdmTGtGeEVaQmFfeUFHM1M4WGRreVI3TGVZZmtzTUkzajNWQnk5NHVrZnhNUkpJcmZFM18zNWstdkt1aGY2ektaNEo4eGUtcmdydzBpM1puNDdLWFZKcC1Pa3N3bzBLMWY5Nk5iVWRhNlZmMURJQlF6M1U2bWpVVGF0VGNDNTFkWVZfUHlJWGUyMWJ6cXYxaGZ6ZXk4NTE2U2p4Rk5qamU0VkdzNThOZEl0UW1IazhBMGpMS2lHOV90WjdjRkVtRkxERk9KQ2QtOHhyM21fOXVIdGxoZFJPTnpCOE0zdmZIVjlBNzR3T2hkY2hjSDBWUUFhdlFlMldGek94RmZ0WFV0TFBMRG1yOVpDSnY4dnY0bmkxeHB5LXE1UjE2TlhJVDNubDZhd0pYcW1UQ1ZWdEVpdUhKa1ZpYmVwM2EtY0hxRzRxR3VST3V4S0lIV3FxRU00SlFJdENaNlRoZjlDcFc2d2gxVXlUVXg0NlhGTjRYVUs2TkllbmJNTjFtbHU0OVRSbXAyUUl4WWtCRU5OaXJLaUZlek9IcUNpdHdGZG5PejNwUGMtMjhfRlVZemdlZzFTQ3N0cUN3NXFXcFZOSWJDcFdnMFFGUEYxVmk5OE5BSzF4UGJNb01UcUFVeFYyajFmUWJrM2hGcGtSd01NWll5T1hWdEpjRVYtR3F1N2tyZnNzWGFSUjVyZHNBMFR1ZkxIT1QySDRHUFI5c2Z3Q0dLX0xBbzZIT3FkT1poNXVxdnR3REhWckFlc01pNTgzcDlYSnhERm4wQU9XUWVyQm9NSFdtdWcyNGRDOGZ4S1RtczRQdVQwaU5Rc0dralNHWHBCbDA5TVozRU5kNE83V202dUNfZzZWMHU1SmdITDFEckVOdHA0REhrZllfbk5oTG13djFFTU96NXo4SDAyWC1RVU5DaGo5UV9YM1BpNERWWUVmYlk2cHZSS0F2NDR5MnpxNmpVQVdWalZ1dm0xMWp1U29nc1pScS14ZXJn?oc=5",
+   "t": 1796469897
+  },
+  {
+   "src": "Yahoo股市",
+   "cat": "tw",
+   "title": "台股重挫1079點！AI股掀拋售潮 資安概念股逆勢突圍",
+   "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxObXhNM1lDNEJ5QmMtV0RPbHFnQnNMaHJZUl9nX3N5TUp2akdiaFMtaUxTaUNXdjlqak1EZUx6bGpIYjlNSk1SZjJ0N0NuYks1cEpBQ2pfYWJnTDVCcTJBaENvQkRaUkFSNENoZ0VaeG4td2xqSE04cUszUFhWeFlZSFJWTDNsV3ZIWjdSanlpS3J4SjJuRXYtMEs3YjFIZzZzSDBfX3hWZmVldlJyY3R6X1hzaERadjluVUJ4WFlaZWN5b3hYMS14ZnlBelE2b1ROQnBSSVNkd2lFeEl2a0VSVzI0ZkJWeWJBNnU5Q1hnTkhhOEx3U2hxUGV0OWMwV3FzWEtvUkF3ZHZod3pRdmdqQW9FWTdVUzRGOGJHODdHWHd1OTJIejE4MUZKM2V0WC0xUGxjVVRBVWowVzRNek9RSzdjM2dUTTBaeEE?oc=5",
+   "t": 1796469176
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "特斯拉合併SpaceX恐稀釋股權50%！馬斯克持股33%卻掌握76%投票權",
+   "url": "https://news.cnyes.com/news/id/6681409",
+   "t": 1796469004
+  },
+  {
+   "src": "TradingView／Asian Corporate Newswire",
+   "cat": "us",
+   "title": "龍電華鑫公佈2026上半年業績：營收增長勢頭強勁 股權激勵計劃錨定高目標",
+   "url": "https://tw.tradingview.com/news/reuters.com,2026-12-05:newsml_ACN112108:0/",
+   "t": 1796468917
+  },
+  {
+   "src": "動區動趨",
+   "cat": "crypto",
+   "title": "傳 Arkham 系統遭駭，假中本聰標籤被掛上伺服器",
+   "url": "https://www.blocktempo.com/arkham-reported-system-hack-fake-satoshi-nakamoto-label-still-unofficial/",
+   "t": 1796468809
+  },
+  {
+   "src": "CNN",
+   "cat": "us",
+   "title": "Inside the ‘horrible game of telephone’ that set off panic on AI and encryption",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNXN4eHRDTFMtYm01Y2pSdElDc3VEOGdpRDNVMWtwMjNDOE9HN2VzMV9aRmNsOEwzNjNMMmxTTEN6eWx1WnZuSnpTOWs3SDVKMTllLS1DWExqNW9sTVN6a1Q1MmVPd3FlSnJUWmJucmVqcEF3Q2xBUU0xdW1pdTNOQzAxSFBzSDdSR3c?oc=5",
+   "t": 1796468416
+  },
+  {
+   "src": "CNN",
+   "cat": "us",
+   "title": "What 2028 Democrats would do about AI",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSkl5YkVEdHlDQ1BZN1lxVEdrYTJoT3BydWhhaGJDVU5kMF9EMnl3bklMZG5OOENPSkI1WmFwN0NGVGFiVHRmU0p4MXlmajczbjBqR2twdlpNUG8yOUZPSFpHSXZmRThTcmNYcF9GU3FaYU9sLXVtUUw1VmFUWFNlWFRBUjhnQjYyaTJZbzB3U2JaQWU5aUhFS0lLM1g?oc=5",
+   "t": 1796468416
+  },
+  {
+   "src": "CNN",
+   "cat": "us",
+   "title": "Americans are already buying less food, yet grocery bills could go up anyway",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5VSUVYY3dBYU1qY2tvcWdMWU5yNEZlVEJrS19GTHkyYnBGeFMxXy03MkNfbV91QWNDVDRPd1VuWXo0T0VpUDVBQUFHX3Zqc0pSSTB6VkRUVkhzOE9YWWZjaWItVWRPSGs1YkF2N1VHRnhmb1RDcnpuTQ?oc=5",
+   "t": 1796468415
+  },
+  {
+   "src": "動區動趨",
+   "cat": "crypto",
+   "title": "中本聰幣異動傳言延燒，區塊 1 的 50 顆比特幣其實沒動",
+   "url": "https://www.blocktempo.com/satoshi-rumor-block-1-unspent-block-30178-arkham-patoshi-mislabel/",
+   "t": 1796468182
+  },
+  {
+   "src": "富途牛牛",
+   "cat": "us",
+   "title": "明年，超萬億美元「股東解禁」衝擊美股",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdW4tY3k4UGNPTHIxelYySG1lX0FSdGcyOTBlamFCU3V4QU1DS1AyY3dlN3puZkx3ZmljNUZUOGN2ZUxWT3lPQmgzVEZZVmpEM1Y1WVZvMmtERW1XemZWWUVTWnFmWm5jLTIzWVJZU3pwYXNIeEctV3UtQjZCVkZBaVZsMl9QM0IxR0RtdVlXZGtNS0xIVXBFOXMydHpSQQ?oc=5",
+   "t": 1796467980
+  },
+  {
+   "src": "CMoney",
+   "cat": "tw",
+   "title": "TWA00 加權指數- 美股科技股遭遇重挫！AI交易開始降溫？下週台股要注意什麼？ - 股市爆料同學會",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE11N1hzLVlkWnRjT1pJRFFnNTdnN2ItSmhwVTNJbjk0MlZqdGd4dnFXYURRcXo0bVExWmlIYXVMNUgyRW1RNUx2dk45bVVldE55YlNnZ3dMczA?oc=5",
+   "t": 1796467912
+  },
+  {
+   "src": "動區動趨",
+   "cat": "crypto",
+   "title": "單身男用 AI 提升約會技巧，這反而讓女生跑了",
+   "url": "https://www.blocktempo.com/kyle-secretly-records-dates-claude-grades-hard-fork-consent-ai/",
+   "t": 1796467787
+  },
+  {
+   "src": "TradingView／Reuters",
+   "cat": "us",
+   "title": "在收到美國國家安全局（NSA）的警告後，谷歌和Mozilla著手放棄一項被廣泛使用的加密標準",
+   "url": "https://tw.tradingview.com/news/reuters.com,2026:newsml_L4T47G02R:0/",
+   "t": 1796467496
+  },
+  {
+   "src": "TradingView／Reuters",
+   "cat": "us",
+   "title": "路易吉·曼吉奧內建議對殺害醫療保險公司首席執行官一案判處25年監禁",
+   "url": "https://tw.tradingview.com/news/reuters.com,2026:newsml_L4T47G02N:0/",
+   "t": 1796466653
+  },
+  {
+   "src": "鏈新聞",
+   "cat": "crypto",
+   "title": "Aave 一週清算 5.1 億美元抵押品，史上最大單筆清算 4,670 萬",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sbDc0emkza0FzWlBuRThMMG5vZk5YS1BJN2V5cVpQUkVVTVB1U2VYenV1Z1FOdDlGT0hIWGJvWnlFVXpJRVNBaVAyVUpRQXJmbGlXc1BGamYxbWFXWjhOY201UWtlZExhNVB3NmhXS3lYMERVa3c?oc=5",
+   "t": 1796466190
+  },
+  {
+   "src": "Cointelegraph",
+   "cat": "crypto",
+   "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+   "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1796466180
+  },
+  {
+   "src": "鏈新聞",
+   "cat": "crypto",
+   "title": "幣安冷錢包分批搬新地址，設至少千萬美元抗量子支援計畫",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFMXNhOEhKMDQ2MkF5NFhTbkdxQnJvcVpFRHFfVE5OdGQxdEZsclBDTUFsbU81dkdWT20tNlI4RVVwUGJUUmlIRFN6MU02VVkzdkhpMDBOWDd4ZmRWXzhvX0VtcEd0NFBtUVpZTFdHSQ?oc=5",
+   "t": 1796466100
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "Google、Mozilla將淘汰P-256加密標準！NSA警告AI威脅加劇",
+   "url": "https://news.cnyes.com/news/id/6681489",
+   "t": 1796465403
+  },
+  {
+   "src": "TradingView／Gelonghui",
+   "cat": "us",
+   "title": "谷歌、火狐瀏覽器製造商Mozilla將棄用加密算法P-256",
+   "url": "https://www.gelonghui.com/live/2796033",
+   "t": 1796465353
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "crypto",
+   "title": "比特幣ETF本週淨流出17.99億美元",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5MRnZSQTVkWW40SEJ6Umw2Y1NaR0g0NEVqQmVyRjd3WGhSYnBnUjlMZzM0VU9SZ1BseXVKRzFHUGhPVlhLdHdnSTM4VQ?oc=5",
+   "t": 1796465107
+  },
+  {
+   "src": "TradingView／Gelonghui",
+   "cat": "us",
+   "title": "YouTube停發純AI音樂訂閲分成 以保護真人音樂人",
+   "url": "https://www.gelonghui.com/live/2796030",
+   "t": 1796464947
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "crypto",
+   "title": "誰在傳播「OpenAI 破解密碼學」？起底加密恐慌中的爭議爆料者「醫藥哥」",
+   "url": "https://news.cnyes.com/news/id/6681601",
+   "t": 1796464813
+  },
+  {
+   "src": "TradingView／Gelonghui",
+   "cat": "us",
+   "title": "馬斯克要報廢約1000顆星鏈衞星",
+   "url": "https://www.gelonghui.com/live/2796018",
+   "t": 1796463192
+  },
+  {
+   "src": "TradingView／Reuters",
+   "cat": "us",
+   "title": "幣安推出1000萬美元計劃，助力加密行業應對人工智能驅動的加密威脅",
+   "url": "https://tw.tradingview.com/news/reuters.com,2026:newsml_L4T47G02J:0/",
+   "t": 1796463146
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "crypto",
+   "title": "瀑布洗臉：BTC擊穿4.2萬美元 一個「證券欺詐犯」引爆的恐慌？",
+   "url": "https://news.cnyes.com/news/id/6681590",
+   "t": 1796463008
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "crypto",
+   "title": "量子引爆極度恐慌——各方如何看比特幣未來？",
+   "url": "https://news.cnyes.com/news/id/6681589",
+   "t": 1796463007
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "crypto",
+   "title": "黃仁勛閉門紀要曝光「復職內幕」：萬斯親自致電「保駕」 白宮出面為復職背書",
+   "url": "https://news.cnyes.com/news/id/6681588",
+   "t": 1796463006
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "伊朗稱擊落美軍F-16戰機！飛行員獲救、川普：不排除遭擊中",
+   "url": "https://news.cnyes.com/news/id/6681539",
+   "t": 1796461803
+  },
+  {
+   "src": "CMoney",
+   "cat": "tw",
+   "title": "【即時新聞】科技類股全面回檔！Semtech(SMTC)盤中重挫逾10％，資料中心與AI概念股承壓",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzeTdPRU9ZaWVnd3doQzNyampNbmZ3QldRUkRzTktDXzAtSkdrWGtXeXc0MVlpLVBMSl9kT0xuMGVRQXVaMlgzVnVHOHl4OGhTOTQzZ0FqR3dhT0J3SWR6SjR0Uk9NdFk?oc=5",
+   "t": 1796461287
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "crypto",
+   "title": "黃金大漲比特幣暴跌 20%但真兇不是非農#BTC#黃金#非農",
+   "url": "https://news.cnyes.com/news/id/6681581",
+   "t": 1796461211
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "crypto",
+   "title": "項目周刊｜新華社報導「比特幣價格暴跌」 USDT市值超過以太坊",
+   "url": "https://news.cnyes.com/news/id/6681580",
+   "t": 1796461210
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "crypto",
+   "title": "OpenAI 破解比特幣密碼學？研究員親自否認！一則未證實傳聞如何引爆幣市恐慌",
+   "url": "https://news.cnyes.com/news/id/6681579",
+   "t": 1796461205
+  },
+  {
+   "src": "CMoney",
+   "cat": "tw",
+   "title": "【即時新聞】科技股爆發拋售潮！Cerebras(CBRS)重挫逾17％，輝達合作利多仍難擋賣壓",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84R2JtU3BwYjdMbDd3RVl0Z2hXNVVFWlQ3UlJIUndLZ0IxYWYzZlJBMWhqZzRqY1pfelJzZlE5MkpUVkN6bTdmM0pOZ0pCRXBpYmxsMnNMUGIxMjg0ZzBETlp3eE0zUFE?oc=5",
+   "t": 1796461003
+  },
+  {
+   "src": "工商時報",
+   "cat": "tw",
+   "title": "《通網股》中華電打造醫療救援雙防線低軌衛星、背包式5G齊上陣- 證券",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCVHNEa0tiNzlHYkYtMjM0NW12N0d0ZFNiQjlXQnpvWHpZWENuYWJHUXNiWkZKS0pvX1l6WW1nemdUaW9qdVBheU5jTDl1Xy1IbF9tTFR3QmpoWVZvMWRF?oc=5",
+   "t": 1796460540
+  },
+  {
+   "src": "鏈新聞",
+   "cat": "crypto",
+   "title": "Bitget 組建專項研究團隊，專注比特幣後量子安全",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oWDhYazRUVGplVG1tWFZabkotNlBzOGpvNEpUWWlvb3pCclYzRHRoUms3eXlCWWxKR2drS25GS0dlbVVNVEFfMU41c3BSQkFyR0NySHpCV1NzWUtOMGE2WlEydkxOdw?oc=5",
+   "t": 1796460230
+  },
+  {
+   "src": "Yahoo股市",
+   "cat": "tw",
+   "title": "台股震盪避風港曝光！「9檔ETF」受益人、規模雙增 日均量11萬張人氣王是它",
+   "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxQUjcxOUJaTGdRc0J5cFdrMllBT2hhRTJUR25iSUpDajN5Z2w2UWtJQ0x2M0JWd1JyRm9jVjFaRE5jS3pzSWJpVFZXOW1vckE2N1RBX0tEUmVPSHYweFRvWGxhXzhMUTBHbG1KU0RtNjdZWWZjSXQ4c2tPY2N4LW5PLVRhWnRsSkdDWU93d1E4eFpVM0RHcHVOdWtNWEFEZDNxNGRlVmtoY2JJSUFFU2lWd3I2M2xOYVdSdGliVXcyS0ZzdDYzTU1XQUlBSmZIX2JHdG1ORHlnRTV6RkpVLWh0em9YSE5kcUxIQVRHemJpV3p2Tk9WZ2tnZG8tNllZSFBveVVNUVNzYVRzRmxkSmljM0RIczJ2bklsanlySVpzb0tIc1kwbjA1NzV0NzZpdlVDbUI0c2tENkVjWjNRUzZaclY3RTRQLWdIS2hncUhtV2pFNzltdTZfSjJVRWUwdVp1dld6bDNJdnQ5WElvcVNzQkUzWWg4T3hZVEZiQmM1aE9LNmVTNV9QcnZiUDhrakVFMm9KRUl5eHVCTkE4Y0ZMdGprTmpTUVJ2elVsUA?oc=5",
+   "t": 1796459580
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "crypto",
+   "title": "比特幣抗量子保衛戰正式打響！9 名開發者聯手推動 2027 年 1 月升級提案",
+   "url": "https://news.cnyes.com/news/id/6681573",
+   "t": 1796459404
+  },
+  {
+   "src": "工商時報",
+   "cat": "tw",
+   "title": "《電通股》全國電雙12促銷登場節能補助帶動年終換機需求- 證券",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OTk9qS1h5bHVzNXhDSGdZcGtsbFQ0UmMtNXpNUzdSWTB3QjkwX0Q0UTJhbUE0S3RleEdkZGtTSHRSYVlvSjJDV0VxVmZmS29xdVlqazR2NlZNMElyVDlz?oc=5",
+   "t": 1796459160
+  },
+  {
+   "src": "TradingView／Gelonghui",
+   "cat": "us",
+   "title": "中國首個獲批口服GLP-1減重藥物啟動商業供貨 電商單價666元起",
+   "url": "https://www.gelonghui.com/live/2795975",
+   "t": 1796458843
+  },
+  {
+   "src": "商傳媒",
+   "cat": "us",
+   "title": "美股回檔逾一成引爆多空交鋒 摩根大通警告勿將反彈當復甦",
+   "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOV3ZQV0pMRmNBblZXRHl1UUd2cUJnbXpjN2FTbVZJWENGb0tra3BSa0VweXFGQWxJTGR1VmMxczEtNXBsLVBSSFdyWWlvdTlnbTZSOE1Cb0F5Y2d0UzFKZFFodnlNajJjZlk0dTZxdnFCNVltN1VxZWZ4NUZKb0syUkFTdWZhOUZNN0R0SlFiTXgzMWo3a2pVamZWNF80UTZwaUs5c1FTUURoeFFNZzNreW5QQi01SXBIV3VQWEt6T1Y5ODl6d0dRODNMejlXMVFLSVQweUxhVndHZkFpel9EOTNZckRxMndIMERVVGtBWkF2Ul9veHU1ZDFjX0ZGbC1Wc2NZMmdsN0tORnlzaURDWTNJV1dBc1BDMl9id2Vka0dCdnRCcDBuN2ZfdjdYVDJxWTdPckFLSVc5RlVEQjJsUklmLUdQVlVMYWthOGZMaVhWQ2toZHpsYlNOOHpFcG9DVENEWnVhSDRtYlpNTTMxclltQllLbjZUeDZ1S0d0aXRuV1hiNGpSRXp3R1NMQ2h1WHhpRlZmeGduMjg?oc=5",
+   "t": 1796458734
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "黃仁勳閉門問訊重點一次看！承認輝達晶片遭走私中國、曾讓手機電腦離身、親自談妥川普25%抽成",
+   "url": "https://news.cnyes.com/news/id/6681473",
+   "t": 1796458205
+  },
+  {
+   "src": "TradingView／Gelonghui",
+   "cat": "us",
+   "title": "福特在美國召回56384輛汽車",
+   "url": "https://www.gelonghui.com/live/2795969",
+   "t": 1796458057
+  },
+  {
+   "src": "工商時報",
+   "cat": "tw",
+   "title": "《基金》全球9大機器人峰會輪番登場日本機器人概念股行情轉熱- 理財",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuWHdHT1VhT3BaYzZBNlpUemRQZ2RndHhrTnZuelhoSHNScDd6RFhQWjhYbDhnWHE5ZC1HeWE2blFLcVJ2dHh1R0h6dG9QQVRvcGVKTFltWTlZZW9zdWU0?oc=5",
+   "t": 1796458020
+  },
+  {
+   "src": "CMoney",
+   "cat": "tw",
+   "title": "2454 聯發科 - 有買在3830的零股，有買在3970的，4150的，4500... - 股市爆料同學會",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUTEpFZjgweFQ5eXY5VWNRLUVOV3FnM3pnQTc0RnJJVjZGR205QlhvTlc5cVFoNDNqbUxxNmlWc1dnaVVibXFmeDZmaTNnTndWSTdCM3lpbzg?oc=5",
+   "t": 1796457654
+  },
+  {
+   "src": "CMoney",
+   "cat": "tw",
+   "title": "APLD Applied Digital - AI雲端股血洗、避險基金急撤退：華爾街正為「AI泡沫」買保險？ - 股市爆料同學會",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BcGxNemh1eldBb3ducjlGX1BUYXFfVjVMM0QzajBvX3RSMkkxZ2ZrWWlVekw3eEpEX3JqRlpOcDJaM0RXN2lZZk5OQUdQb0FUUGo1UFZPbnM?oc=5",
+   "t": 1796457637
+  },
+  {
+   "src": "CMoney",
+   "cat": "tw",
+   "title": "AI雲端股血洗、避險基金急撤退：華爾街正為「AI泡沫」買保險？",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tOVBsSGpSMnlucEJmMHZoT2hTdS1jdnQ5MlhLeU9lbkRiWGZLVUhoZmVVeEJCaGhvWXZ4RENKbHdNOUJzRTY1SVBnRDVCRjVoSzNhd3lVT0R0YjRkbHRBa0RjNWFOMjQ?oc=5",
+   "t": 1796457630
+  },
+  {
+   "src": "CMoney",
+   "cat": "tw",
+   "title": "【即時新聞】AI概念股TTM Technologies(TTMI)重挫逾10%，科技股拋售潮波及半導體同業！",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aQjUzY1N2bUtpSkEwNFltRXZRSmhjbDZJZTBlbXZWa0wzWHFvdDJ0Mml1SXp3SXlpelA5SkNRRHdweFZVOXZUWGlZLTBtendCSzFPcTdtd3E?oc=5",
+   "t": 1796457578
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "鴻海11月營收1.26兆元創同期新高年增49% 前11月突破10兆元",
+   "url": "https://news.cnyes.com/news/id/6681535",
+   "t": 1796457373
+  },
+  {
+   "src": "鏈新聞",
+   "cat": "crypto",
+   "title": "黃仁勳逐字稿：2024 年在上海，Alice Huang 曾能接觸他的裝置",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE83ZDFpenViRHY0bzdDVGh4VU9CRWhyUXB4SkZYcDI2QWhuY3k4bzZLVG9qY1JjUWFUNXJuMUd6eGJNUENFNU1BODMyY1dYYVJsMzhZVURSSmlINFZTdmhBM3MydV9OcE9NbkgxRlhOR3pkNG8?oc=5",
+   "t": 1796457105
+  },
+  {
+   "src": "Cointelegraph",
+   "cat": "crypto",
+   "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+   "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1796456760
+  },
+  {
+   "src": "Yahoo股市",
+   "cat": "tw",
+   "title": "台股逼近5萬點、資金逢高獲利了結 11檔主動式ETF仍逆勢吸金",
+   "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxQc09rUUF6R3paSGNTUEtTSlJOVk5kbEJKZzZkeEV5UHlmazFVMlFlc3pTcXhIa09GR2VyakNTdS1ud2t5eEhjSWl4R01iYWhqZnNjdDIyOU9uS3RMcnRxdVFPblVzb3lfejd2R3d0RS1DNEZ6clMxSzJ1TXBPdGJ3TnlRUUVCeE9JZm5RN2oyQjNzMEJ4bExPQWYtb1A3MzZIeEQwX3RFdzctVU9wX0VINGxJZXRSc0wxMndnYklyZU5JMzRnQUlkQkJ4aE0tVVlpbFBNaHdGS0pNaVlYSU1YNE10blN0bE1pQWQyYndTbW9aYlFuOVphMkctaDhNaDZqVjdkU0tOX1pNenpkWTFTcVJVNUhvRnhibkNZNEhOOHprcHAwbTJQVUNjTTZUR3BHeC1jbXBHYnBfcFJLUXhJZzl1TmthbWhBcjB0bjNpVllDbG0xa1hxaFJOOFFGVlhyNWhwbjVhNEVtSU9jNUdIbk1pRUJoUWZOcHc?oc=5",
+   "t": 1796455483
+  },
+  {
+   "src": "TradingView／TradingView",
+   "cat": "us",
+   "title": "Best Buy Co., Inc. 12個月目標價調升至100.25美元，隱含5%下跌空間",
+   "url": "https://tw.tradingview.com/news/tradingview:42b6e8cbf9236:0/",
+   "t": 1796455200
+  },
+  {
+   "src": "TradingView／TradingView",
+   "cat": "us",
+   "title": "Bilibili Inc. 12個月目標價調降至19.39美元，隱含67%上漲空間",
+   "url": "https://tw.tradingview.com/news/tradingview:b6a0d7e23e886:0/",
+   "t": 1796455200
+  },
+  {
+   "src": "TradingView／TradingView",
+   "cat": "us",
+   "title": "Canadian Solar Inc. 12個月目標價調降至10.84美元，隱含175%上漲空間",
+   "url": "https://tw.tradingview.com/news/tradingview:674c935592c85:0/",
+   "t": 1796455200
+  },
+  {
+   "src": "TradingView／TradingView",
+   "cat": "us",
+   "title": "Dollar General Corporation 12個月目標價調升至145.25美元，隱含5%上漲空間",
+   "url": "https://tw.tradingview.com/news/tradingview:395cf1fdb0894:0/",
+   "t": 1796455200
+  },
+  {
+   "src": "TradingView／TradingView",
+   "cat": "us",
+   "title": "Intuit Inc. 12個月目標價調降至340.44美元，隱含23%上漲空間",
+   "url": "https://tw.tradingview.com/news/tradingview:9402ac4a45d6d:0/",
+   "t": 1796455200
+  },
+  {
+   "src": "TradingView／TradingView",
+   "cat": "us",
+   "title": "Malibu Boats, Inc. 12個月目標價調降至28.29美元，隱含39%上漲空間",
+   "url": "https://tw.tradingview.com/news/tradingview:64f41c419c361:0/",
+   "t": 1796455200
+  },
+  {
+   "src": "TradingView／TradingView",
+   "cat": "us",
+   "title": "NVIDIA Corporation 12個月目標價調降至238.32美元，隱含72%上漲空間",
+   "url": "https://tw.tradingview.com/news/tradingview:a90f03c76b084:0/",
+   "t": 1796455200
+  },
+  {
+   "src": "TradingView／TradingView",
+   "cat": "us",
+   "title": "Transocean Ltd (Switzerland) 12個月目標價調升至6.81美元，隱含41%上漲空間",
+   "url": "https://tw.tradingview.com/news/tradingview:822f24c94ecd2:0/",
+   "t": 1796455200
+  },
+  {
+   "src": "TradingView／TradingView",
+   "cat": "us",
+   "title": "Veeva Systems Inc. 12個月目標價調升至325.12美元，隱含18%上漲空間",
+   "url": "https://tw.tradingview.com/news/tradingview:82e325c86f08c:0/",
+   "t": 1796455200
+  },
+  {
+   "src": "工商時報",
+   "cat": "tw",
+   "title": "《資服股》傳奇網路：將持續採取多元化經營策略- 證券",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rTFJYeGFrcEN6WkQyQmlFMXVGQWtNU0xhMmNVMnNPbjBpQTh5a3FVOUotQjloWFdRbDd3Qms0WmM1emhzdEZ2RWpjWGlYeTJOU0pfM1RVcTI5el9XaFAw?oc=5",
+   "t": 1796454960
+  },
+  {
+   "src": "Yahoo股市",
+   "cat": "tw",
+   "title": "不追台股抱黃金！他手握現金看上2檔ETF 網曝避險關鍵：分批布局",
+   "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxPdm1lVTNYNktUQ3ZoWVB1M05jd2J3YzJxRWJYZTZpYXpRS2Y4MDlDYVdKWmwxZEhuSFphMjQtMlVpVlVCZURqNzZTTTVmRGgtSlMwaWJlWnpMUjhTX0NRNHNRenUyZk1UUkNJZVl6XzE1YjlJVUJGaW9SdEhjc05SeE5IeTlwX0QzajBKQWs1SlFGNlVGakgtNzdKbW15MDl5ZWZmVVFTU1UtT1lrMVhHT2RlYU9OdXRJOGVETlYtRUlzNDVzWU1nSWt5dW12MVZGdXd3WmVLSnE3SGNZZHVoQlY3S05QVFRnMjNpTGRnWTFOcFZYSm96LTZyOU1pcjdDemRBQURNdkZYUUxsTGp1MVZJeWpfb0E4TWNfTlF1MTFWbUxocFZocDJtS0lrUGNUNTBYVXU4N0k0eVdjaW9ZX1Q5NmVUM3Z3TFNiUnZNQk96MEJveXI5aDhnWFhlNDRab0NVOTl6RVhZRy1Udnc2WGNZMDJPWjltaE9DVWJHLWdTaUE4V0FaOXFSclU0YlJT?oc=5",
+   "t": 1796454727
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "黃仁勳揭輝達投資內幕！每年評估50至100家公司、親自參與重大交易",
+   "url": "https://news.cnyes.com/news/id/6681437",
+   "t": 1796454606
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "囤幣大戶Metaplanet 考慮出售15%比特幣持倉",
+   "url": "https://news.cnyes.com/news/id/6681524",
+   "t": 1796454178
+  },
+  {
+   "src": "CMoney",
+   "cat": "tw",
+   "title": "TWA00 加權指數- 0050與0056成分股出爐：增刪名單總覽- 股市爆料同學會",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MZFFzUjZZTS1jZmVNaGF0Q0g2b2k0c080SEw0b2xoLWE3Tms4ZTdLT0ZuTERmVnVtRDAwTWU4NnQzcFF1TC0ydDBaMW9pV0N3SXF4eTRlbjk?oc=5",
+   "t": 1796454174
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "crypto",
+   "title": "比特幣一度跌穿 4.2 萬美元！「川普媒體」爆清算危機、急補 2,500 萬美元保證金",
+   "url": "https://news.cnyes.com/news/id/6681527",
+   "t": 1796454009
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "crypto",
+   "title": "加密市場血洗逾 39 億美元！比特幣暴跌近 14% 、黃金逆勢上漲近 4%",
+   "url": "https://news.cnyes.com/news/id/6681526",
+   "t": 1796454008
+  },
+  {
+   "src": "工商時報",
+   "cat": "tw",
+   "title": "《百貨股》統一超ibon自助結帳再升級- 證券",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0ybjMwZU1BTzRySVVEcWJXYkxNQjBtMWgwSUstazdrakwzM2h6WmVpWGFYblJ4dTVkaG82aUdnZFQxWThKNTdjZFdhYUhKdWxlWTRZR1VCSjRPWHFiT0xn?oc=5",
+   "t": 1796453340
+  },
+  {
+   "src": "CMoney",
+   "cat": "tw",
+   "title": "3701 大眾控- 大戶持股續高；散戶持股續低- 股市爆料同學會",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14Tnh5MFNxbXQyN3dyTFdHNk1EbFhHa0IwMjZ3elVEbXFXQ2NrRUJVRWtCWndPYlA2Q2p2NlNFbGZ4eC0xbUpKb25zaTVRTUZ6RENSd2FMdTU?oc=5",
+   "t": 1796452627
+  },
+  {
+   "src": "工商時報",
+   "cat": "tw",
+   "title": "台股短線恐破4萬？輝達內控風波延燒 投顧觀察3重點：明年底仍看5萬5",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PUmxSdGxrdWN3NlF5ei1uSGJyX3dPZ1NSenFvYzVvZ3pjV0t5WE9INmV0Q2I3bkpzOEV3V3JsTWhkYW53NmFtNWFVQmdzZG9pRVRXZ3dYZC12bERZd0Nz?oc=5",
+   "t": 1796452620
+  },
+  {
+   "src": "鏈新聞",
+   "cat": "crypto",
+   "title": "中本聰的幣怎麼辦？F2Pool 王純提回收給礦工，ADA 創辦人：凍結就是偷",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YZlhqMHFLdXV0ZElUNnRCbUplLXkyaXY0RnEyQVdLRUc2ZGdqdVFpUll3TEhwQTZxczVmUWs3eWl5Z3NoUkNiTC0tVVhVUW9fRHhoNXpnQVAtd0toUEloX0JCNTVhQlVLVERheGVSTko?oc=5",
+   "t": 1796452527
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "美股下周邁入23小時交易時代 亞洲投資者將迎來哪些變化？",
+   "url": "https://news.cnyes.com/news/id/6681426",
+   "t": 1796452522
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "黃仁勳安全許可遭撤銷！美能源部長：目前無恢復計畫",
+   "url": "https://news.cnyes.com/news/id/6681258",
+   "t": 1796452268
+  },
+  {
+   "src": "TradingView／Gelonghui",
+   "cat": "us",
+   "title": "美國能源部長證實黃仁勛安全許可被撤銷 暫無恢復計劃",
+   "url": "https://www.gelonghui.com/live/2795932",
+   "t": 1796452218
+  },
+  {
+   "src": "鏈新聞",
+   "cat": "crypto",
+   "title": "余哲安觀點｜比特幣這次恐慌的不是密碼學，而是治理與問責",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBQN2FtWVgxN2N4ZDBwcWVua2ZmN2JEYy1vbmtnYTAzZFhHOTdVN2hIZGVzTW45aXNhVHA2MlI0SDhvOE9sUVl3aXREdE00WmVmMWU3ak9kVnVFR3FaOE5iVmlhR2hiaDBUT0ZmdDBkTQ?oc=5",
+   "t": 1796452200
+  },
+  {
+   "src": "Yahoo股市",
+   "cat": "tw",
+   "title": "黃仁勳「被狂審」台股危險了？謝金河示警1情況",
+   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNQTdNU2FlZHZvNVd4bHEyMlBFOE9QTWpxM3RLdnlRd19EbmIyNDNwTkpYVzBQLTlVREVZcjctR2ZwNWxQRTlBYmNud29pRGNfeWlUN3RhbkVXUDgxZHQwRzFObjNjcFNzMmU5WDYtRzZJd3ZIVTRNZ0x2THVZcVNDRnY5dXRMN2xOVDhzSzVXekFHR0hUZGxfNXNJRTRTT1JnaW9jNUZuWEdnUHUzSnpONXhxY3MxSmctVFlkUGxzX3JQM0JTWThwWml2bXhGN0JMUG1fQkNleWpiMmctNXZQdDFwVWpHZHVFdDE1N253ckJrampETmpSR0hOVzZpNTBLcURnbTFnazdoRlhHSUpTYi0ydld4QkxLUTNrSk9vWmRSeTBGMjMxVldWdU8tU1dQdzlINWZMeXM?oc=5",
+   "t": 1796452040
+  },
+  {
+   "src": "TradingView／Gelonghui",
+   "cat": "us",
+   "title": "黃仁勛稱出口合規方面的問題很少會傳達到他那裏",
+   "url": "https://www.gelonghui.com/live/2795931",
+   "t": 1796451859
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "黃仁勳揭盧特尼克是「主要聯繫對象」！一年見面數次、會簡訊、通電話",
+   "url": "https://news.cnyes.com/news/id/6681484",
+   "t": 1796451005
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "crypto",
+   "title": "AI 破解恐慌潮延續：P=BQP傳言讓BTC跌破42000美元",
+   "url": "https://news.cnyes.com/news/id/6681506",
+   "t": 1796450413
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "凱基人壽新單保費翻倍逾八成增量來自投資型保單",
+   "url": "https://news.cnyes.com/news/id/6681505",
+   "t": 1796450405
+  },
+  {
+   "src": "TradingView／Gelonghui",
+   "cat": "us",
+   "title": "庫克：蘋果是台積電美國工廠首個也是最大客户",
+   "url": "https://www.gelonghui.com/live/2795914",
+   "t": 1796449351
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "皇翔(2545)北市兩案已售八成以上宏盛(2534)淡水373戶成屋改找代銷",
+   "url": "https://news.cnyes.com/news/id/6681494",
+   "t": 1796448605
+  },
+  {
+   "src": "CMoney",
+   "cat": "tw",
+   "title": "2723 美食-KY - 日本餐飲股9年能漲12倍台股能跟上？ - 股市爆料同學會",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MRUs2a1NYRmZyQkpIVVh1VnJfWC0tR2dGbnlMbTlGQVduNThia3ZzM3VCNGcxRUE4UUpobTVkVUgwSEZWM3JHM2JWVUljM1lMQzUxTzRpcEE?oc=5",
+   "t": 1796448296
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "蘋果、AMD、博通搶台積電晶圓！魏哲家急喊設備商加快交貨",
+   "url": "https://news.cnyes.com/news/id/6681420",
+   "t": 1796447407
+  },
+  {
+   "src": "Yahoo股市",
+   "cat": "tw",
+   "title": "反彈行情真的沒了！台股重挫1,079點 陳嘉偉預告下週加速下跌、年底恐爆「血腥聖誕節」",
+   "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxPSDcxNUdQYTBNaXdwbFU4d3pVUFd5M1FVcVNjcTV3UzdjX3NCdC00NTg2SU1zd1hoaUlJRGVSNXlxRnRUbEVtVEs3czNhQ0hMbHB1UTZOZ25vSnJkX0ltYlpLMUo1YkQ3bG9ES1g3VWlHWGwtX0xDS1lrYWhHMjJiM3BwSC1tY1pCZFpid3JYR2dwZVVzelNDNW1SWW9oQkFNMHpKbHNJZGctakxpa041cVB1enJrQ0dObHZWV3V3ODVzQm43bVU3NFVuMmRwMmkyTmRHMExZT3ZOOGZPR1BmU3FZTDQtQ3BpLUo3cXlDc0s4RlBfS09aZVZ5RENuajBuQ0p6Z05Jc0V5aUlhLXFXVWdpRkhHaGwycVRDekJRRUo1Qnpmc3dxQUFrZnZHU2piaFJLazdGSnRfNUlHT2wxaXFuc19GVllYUFFFMjMyb1lvSXpwVVBsZEpnUmo5NGE3OVk0a2RuWnFxNmVzTjBGTWp1N25hVW81NkJGbTVrR3I3d0dKUzNNNzNxTGtiT3lFa2Q3dVBuQkcyNVZJNTROLWEzOG5SVjRXLUFDQ0JRR1I1dnotRHc?oc=5",
+   "t": 1796447217
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "宏達電(2498)為AI眼鏡海外上市備貨第三季存貨季增近55%",
+   "url": "https://news.cnyes.com/news/id/6681485",
+   "t": 1796446828
+  },
+  {
+   "src": "Yahoo股市",
+   "cat": "tw",
+   "title": "台股慘殺千點！5檔人氣ETF卻爆除息行情 最高配1.55元「這檔」意外成焦點",
+   "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQYjBMMWUzbzktS2NmRzRDNV9HTktCTXZQa0FJQU9sWTg0d3d5bVBxZ0dYM1FWTkI2YkhqTF84SmlHN0lpRmJXMUwySVUtOEdlazhGNFBJVFJaNXpIekF1Vmo5UThYMFNXOU1pc2Y0UkltZHAzNHhHRlF4R1hCMkMydnktZC10bzRkUVA0YV9CY3BLejg1UzJ2U3l2VEc4MHlQblVVRHBGM2Z4Q2tSdThCT2tpVFdtd3NDZ0VZd0s2RTBUY1dnMms2TkprbzFyaDZiM2hxRDJia21zTFlGald2d1YydmlhbjZqUFpZbHg3bUE3T2FDX08zby1HVHZZb2dYamdzb1czQVYxRXpjbm5LakhFQVdvU0xRT0FwUHo5eU5mZTNiRUN5a2NDWnV5NTVqVnY4NmFrRDZPc3lYWGxlNTFPRmdEak5jUElSRXFoOVJNWTNwODNGOGxITmZ5akVpWVdPTVZR?oc=5",
+   "t": 1796446718
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "輝達加強台灣AI伺服器出口審查！外媒曝仁寶、華碩遭要求暫停出貨",
+   "url": "https://news.cnyes.com/news/id/6681442",
+   "t": 1796445759
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "比特幣跌破5萬美元！逼近「死亡交叉」馬斯克喊話也難救",
+   "url": "https://news.cnyes.com/news/id/6681030",
+   "t": 1796445636
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "《紐時》調查顯示近400台輝達伺服器落在內蒙古、上海、安徽！美國晶片管制從算力轉向位置",
+   "url": "https://news.cnyes.com/news/id/6681411",
+   "t": 1796445603
+  },
+  {
+   "src": "The Block",
+   "cat": "crypto",
+   "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
+   "t": 1796445060
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "crypto",
+   "title": "AI熄火 全球資金湧向「舊經濟」避險：英國富時100突破11000點創歷史新高",
+   "url": "https://news.cnyes.com/news/id/6681480",
+   "t": 1796445014
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "crypto",
+   "title": "比特幣跌破45K——當前加密項目抗量子進度全盤點",
+   "url": "https://news.cnyes.com/news/id/6681479",
+   "t": 1796445013
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "crypto",
+   "title": "GCSA洞察: 法國「最佳醫院」近400萬名患者健康數據流入暗網",
+   "url": "https://news.cnyes.com/news/id/6681478",
+   "t": 1796445013
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "磐儀(3594)熱成像系統接獲半導體廠訂單用於廠區工安監測",
+   "url": "https://news.cnyes.com/news/id/6681477",
+   "t": 1796445008
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "緯穎整櫃代工比重降至8%緯創仍加碼墨西哥伺服器產能",
+   "url": "https://news.cnyes.com/news/id/6681476",
+   "t": 1796445008
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "〈熱門股〉安碁資訊周漲逾4成 股價追平歷史前高",
+   "url": "https://news.cnyes.com/news/id/6681351",
+   "t": 1796445002
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "MiniMax推出2.74兆參數M4！每次僅動用660億參數 中國AI晶片跑出3倍效能",
+   "url": "https://news.cnyes.com/news/id/6681416",
+   "t": 1796444403
+  },
+  {
+   "src": "CMoney",
+   "cat": "tw",
+   "title": "Jefferies改評級震盪機械股：PACCAR升為「買進」、WAB降評，卡特彼勒仍為最佳標的",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CSW9uWkdXNFFMTFFSMTlxTFZac2Vwc3BqTm5DVzJSc2ViY3Z3ZVA1R3NpeUU4REt2YlprVHZBREdmQ2VreVFCNUEtSmdfSkxLMHB0NlJMWkZxRnVNcW9Sc2pjazFVc3c?oc=5",
+   "t": 1796444301
+  },
+  {
+   "src": "Yahoo股市",
+   "cat": "tw",
+   "title": "台股暴跌1079點失守4萬1！郭哲榮揭翻黑內幕 9檔飆股逆勢突圍名單曝光",
+   "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxNa1pzLVRLSWtCZTBnU05Vakp2SnBMQ2s4WUFmRE96b2cwMFJjWFNfelZDbEhpN0xVZy1kVFhCQnk2dXdkYy1BTWV2WldNR3J3SWtic0RDWFF0U2RvdmNmUzhMQWZBUTl6YzVzbTdPQUZjZm4wN2NmdkxmUno4V1ppSm12WjdQcjRPUmY3S1VhX2wwb2ZkRHRYUGY4UDVHNVZ5azFpc0lQLXdyMVpXNmNXRmt0MkQyTUk0T0xSYld4UXlaekN2c0IyWXNyUHJ3WFhxeDZwMHZFMGVZWnZPT01zUV9Yd2lhSkFTb0pScFI3RVVxOTBiUkVYcEduWURwdWpWUmNzbGt2eWlDQ2ZPaWRvR0R2Vlp0SDc3cDFtZm1PN3BIakFuaXEwVGVnNHpjeVpHY3lxcHd2dklvaGJLTUZtNkhJNzNPdTg1OUFRM2N1SGdiVldpZHNqdktWZFFUTnlpdTNTZVpjYjhONXNFQkVVVVZobC1JYWczOWpsWmdOMGJRZHQ3Y2x2a1FqZHNwclJRZ2RSUjE0S3p4MUI3ZzRoT2hLVTdaUnBLc1dB?oc=5",
+   "t": 1796443910
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "黃仁勳赴美國參議院聽證會、金控法說周、0050換股 本周大事回顧",
+   "url": "https://news.cnyes.com/news/id/6680248",
+   "t": 1796443803
+  },
+  {
+   "src": "經濟日報",
+   "cat": "us",
+   "title": "美股展望／費半重挫6.4% 輝達吐光復職行情 下周博通財報考驗 AI 信心",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xeTdueUpFUkh3djN4U3Jwejl1NUVBSDlxTGtreFh0OXZvRHJEcVhSUTRBajF6ZkZWNFlzcWJGTEVPd202UTJmN1FDQ3BZODR0NGtEY2RvWkxpM3ls0gFiQVVfeXFMT1FYM01PQTluc2lPSGFuM2c1eTAyREoweWdldjNMNENBNUw5ZEtJcGFsamxsY0VWVWp2WGg5dXl2dFREb1M2cXF5MnB3Y1BBcU92SGtqQzZTZ3JBbXNHYlFHQlE?oc=5",
+   "t": 1796443677
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "黃仁勳國會作證避談美執法調查！律師阻止回答是否接獲保全文件要求",
+   "url": "https://news.cnyes.com/news/id/6681436",
+   "t": 1796443221
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "crypto",
+   "title": "誰在資助比特幣的抗量子升級",
+   "url": "https://news.cnyes.com/news/id/6681449",
+   "t": 1796443221
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "crypto",
+   "title": "比特幣一度跌至 4.18 萬美元：從安全警報到 P=BQP 傳言 市場在擔心什麼？",
+   "url": "https://news.cnyes.com/news/id/6681448",
+   "t": 1796443211
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "揚智(3041)新一代機上盒晶片將接棒拚2027年下半年貢獻營收",
+   "url": "https://news.cnyes.com/news/id/6681447",
+   "t": 1796443209
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "輝達幾乎淪今年最慘晶片股 美光乘記憶體荒突圍",
+   "url": "https://news.cnyes.com/news/id/6681031",
+   "t": 1796443203
+  },
+  {
+   "src": "工商時報",
+   "cat": "tw",
+   "title": "《光電股》大立光估12月出貨動能較11月下滑- 證券",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FMEVNODdtXzJlQVlJcXBtODFCb0s2OVJNam43eFRMdVZSTF9LX0VLZ3RseTBXMnRJdlkzVTZQQU55aTBEemxhOE9HcDJ4ZDN4aWx5RDRRZURMVl9sRU9B?oc=5",
+   "t": 1796442960
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "哈塞特：黃仁勳去留由輝達董事會決定、降息或能抑制通膨",
+   "url": "https://news.cnyes.com/news/id/6681421",
+   "t": 1796442637
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "黃仁勳二度下台時間近了？預測市場押明年3月前離職機率升至三成",
+   "url": "https://news.cnyes.com/news/id/6681236",
+   "t": 1796442604
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "馬斯克揭特斯拉長期營收藍圖！Optimus占比上看80%、汽車業務僅剩5%",
+   "url": "https://news.cnyes.com/news/id/6681418",
+   "t": 1796442004
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "沛亨(6291)光纖產能增至4倍再擴產先找廠房",
+   "url": "https://news.cnyes.com/news/id/6681432",
+   "t": 1796441407
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "紐時：中國駭客疑用AI工具Artex入侵CIA、FBI及農業部系統",
+   "url": "https://news.cnyes.com/news/id/6681429",
+   "t": 1796441404
+  },
+  {
+   "src": "Yahoo股市",
+   "cat": "tw",
+   "title": "趁台股墜千點拋售！國家隊放血00953B捲1.1億元 「瑤池金母師弟」被點名4372張",
+   "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxNeFI3amVKOUNqWVpRbVZwblF5NV92T3R2MW9qYWN2aGF6RVB1RERZdVRTdGx6Qzc3T2lGNUV3YzVtNmFnT3Q3U0Jyd3dRQzN6d0l6aGRjckZBcTRsQ2twWGJDbjFldHJ1NFBabmtiR0FKVkFUWEt0bXoxWWZBUGdiWWRHMWQ0TW1RYW05QU9LSWI5a2lla0dBNUtNNE0wRHB3SnduLUhYOFlqUHhBZzY4S3ZkX05jUG5ieEtCSWMzQ1RySEJzTHZmdjIyQWw4Y1JBbjR2N2xvczhhTVkxYUlfSWppQlkwZS1weEJEdW0zVU5BdVdMM1JzeHlrTDZoQVRQZU1rQ19PQjI4VEZZajZKb01DMHBCSXMyb0FpbFFlUXh3R3ozTmNOVi01VnEyVXdHQ21ybDh3b3ZfMWlmWnRKWjVGaDFvLU1YY3BXVW4xUnBaVzQ5aU9tX0h5cS1CUlVHM25RanRKYUFoRWJkT08yMjZQcXl2cmhSeUtsTnViWk1RNXhUcTZNSm9CT2VHa2JmS1NsYjBMS1I4UVpoSFg3WFRxMy02dk1K?oc=5",
+   "t": 1796441256
+  },
+  {
+   "src": "CMoney",
+   "cat": "tw",
+   "title": "【本週復盤】台股12/4重挫1079點，大銀微系統、上銀、所羅門本週有撐",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tZ09KNm5wVHRhR24xd2NQRkdWRkRuRmhvWFpBUjJCQ25NbHNqTTV1VmJQWTcxQXdmaV9SQW9nbTljSVh2VzBMb1NHQ01LNFJLUGpMMkRmaDY?oc=5",
+   "t": 1796440168
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "us",
+   "title": "黃仁勳曾與黃樂發生3至4次性關係！國會作證260次稱「不知道」「不記得」",
+   "url": "https://news.cnyes.com/news/id/6681419",
+   "t": 1796439876
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "us",
+   "title": "比特幣跌破4.3萬美元！單日暴跌逾16% 創近22個月新低 量子運算威脅引爆拋售潮",
+   "url": "https://news.cnyes.com/news/id/6681410",
+   "t": 1796439654
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "強新(5013)半導體潔淨管產能滿載增購設備拚明年上半年驗收",
+   "url": "https://news.cnyes.com/news/id/6681424",
+   "t": 1796439611
+  },
+  {
+   "src": "CMoney",
+   "cat": "tw",
+   "title": "2449 京元電子 - 150多買進的零股賺了30%，請繼續給我撿便宜🫰 - 股市爆料同學會",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15Rk9WMzFLU1NCU01MOHB2dENQVVR6SjhkRmFoem5IcTNSaFVwcXBUOGQ0aVBfbFRaVnNTN2VqNzRSUVgycXc4NUtWLWxTX3NPUGQ5M0NyUmQ?oc=5",
+   "t": 1796438654
+  },
+  {
+   "src": "Yahoo股市",
+   "cat": "us",
+   "title": "輝達延交季報重挫7.8%！美股四大指數全收黑、費半崩6.4% 台指期夜盤逆勢翻紅16點",
+   "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPTWZPR0FNRENDZzR5b2taQzN6MlhwcEI5S2lOQWxURk9BZFhLb1hYWUExMDg1RUQtNjNJc1FONFdpbnJoN2NVN0xhUnZ0WXV6cGF6VENTVzh3T3pySGo1dzdCZE5ualdwQmtTTGFIemxTVmtpUzYyQWtMelVuOXNsV1hUS1hkVFhMWGpLTDlhNVpWd0RjT2RMM19vLW05TEUwQ1RwcEZLVTlMVzFEbDNhczAtNS03cjNzd0licHRqRmphb0Q4UDdiVWNuNUdkNlJpWkYyVU01Z3JlR0U3X1JJNDlVTDdld0F3eUVuNngtMDMwQVBNS19abENUa005a0NHYzVSUWNqcVNSX1N0REZCVnREOUN0bktBQ1BrTVA0ZmZESDJidS1Bc3RSY0xHM3QtWkxzR1FpbXBwZ1ZjSDlMVldCOFJLMnVSLVhQZFpvdHRaOUdOeWc?oc=5",
+   "t": 1796438224
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "us",
+   "title": "SpaceX簽GPU融資租約設備採購上限513億美元、平均利率8.28%",
+   "url": "https://news.cnyes.com/news/id/6681404",
+   "t": 1796437811
+  },
+  {
+   "src": "Yahoo股市",
+   "cat": "tw",
+   "title": "台股一瀉千點退守40K！國家隊砸6.66億狂掃高股息「這兩檔」 轉身補貨00406A逾2.4萬張",
+   "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOVThmQXJOSDlnXzl4Vjh4OXA4Sk5hdDhVZzEtQndIbXE2eDNxQW93VXFRaFBUbEhxM2x5UjFOWS1YNmcwNEhLSmdFWVZiblRBVXRfQlFkT29CWFBId1pCUERIcTFiazh4aDMyemJmdG1kUldoYkthZnNvTDNkcXlnRUwzWFYyZzJtRFV5R3V6MWtqNWt0eFVQakp0Uk1hcThmTTJGTUM1Q0g2LVI1dUJZS3lUbnRlVmlxb3JtaW5CZGRLRHdsaUdOMWtkanNjS3RGN0UzaUppM0NoUzZfNEN2Tm16VWpHM2FKWklMWkpIb2tUQVI0emszQ2dac0hkbjlPNmdGbVpnVDJZSWRieG5ETnFKNW1CWDV2b2F4TlVxNlhjZ1g1cHJUTnYyX0FZOElGYUxWX0c5S3JnWk5fcmgxdzd3bHMtN2lGUUxxNnMxaWhLbjFkTHI3ag?oc=5",
+   "t": 1796437381
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "us",
+   "title": "OpenAI營收踩煞車 輝達內控爆雷 AI概念股掀拋售潮",
+   "url": "https://news.cnyes.com/news/id/6681029",
+   "t": 1796436840
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "crypto",
+   "title": "一條假消息，讓比特幣再次暴跌 20%，一夜之間抹去 36 億美元",
+   "url": "https://news.cnyes.com/news/id/6681377",
+   "t": 1796436044
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "南茂(8150)處分低階驅動IC設備騰出產線做記憶體與混合訊號晶片",
+   "url": "https://news.cnyes.com/news/id/6681372",
+   "t": 1796436022
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "crypto",
+   "title": "金色早報丨比特幣市值跌破9000億美元 以太坊ICO參與地址轉出約3,000枚ETH",
+   "url": "https://news.cnyes.com/news/id/6681371",
+   "t": 1796436011
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "雙雄「土洋對決」！第一金獲00878納入強漲逾6% 兆豐金前10月賺贏去年配息看俏",
+   "url": "https://news.cnyes.com/news/id/6679589",
+   "t": 1796436006
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "〈熱門股〉聯茂高階CCL產能持續上線衝鋒營收 股價周漲逾4成",
+   "url": "https://news.cnyes.com/news/id/6681370",
+   "t": 1796435839
+  },
+  {
+   "src": "The Block",
+   "cat": "crypto",
+   "title": "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
+   "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
+   "t": 1796435310
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "us",
+   "title": "散戶也能學巴菲特選股！研究破解「股神」投資公式：低P/B、低Beta搭配高股利",
+   "url": "https://news.cnyes.com/news/id/6679944",
+   "t": 1796434239
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "〈熱門股〉外資連11買！大銀微系統單周飆漲逾35% 法人看旺Q4表現",
+   "url": "https://news.cnyes.com/news/id/6680160",
+   "t": 1796433603
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "〈熱門股〉金寶明年新品齊發力看好毛利率表現 周漲逾2成",
+   "url": "https://news.cnyes.com/news/id/6679777",
+   "t": 1796433004
+  },
+  {
+   "src": "CNN",
+   "cat": "us",
+   "title": "Blacklisted Chinese AI firm trained models using company reliant on Nvidia chips, researchers say",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUXk0VDQwNU13dTl5Yzcya1lXczE2UDE2dGh2TEx0TGs4NmVVZmJpSnA0aGQ0aHBTNi1PRlZaOTNqbUVudzhsWFVNb2J6NzljVl91MlJPYk1KcVgyV3o0ZnVudzFPT3BYZk44VnpCWXZYNjJiY29xNldjSFN5VkNwY1dGcmtXQXc?oc=5",
+   "t": 1796432580
+  },
+  {
+   "src": "鏈新聞",
+   "cat": "crypto",
+   "title": "比特幣 | 第 153 頁，總計 154 頁",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rancxVXBIam5PbmVNajFfX0RYb0lxdEVMUE01NmRHb29VeUd5ZEtHSlMyb1JTVnlpLWE2VXlZNjVjUzlyVmU1VWFKTjFBcDQxSWtralF3RjdEZVM2MG9RVnVibVQ0bUl5WDh6b2N3bVk?oc=5",
+   "t": 1796432568
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "us",
+   "title": "歐盟重啟3%數位稅！里貝拉嗆科技巨頭「零錢而已」籲領袖別向美國低頭",
+   "url": "https://news.cnyes.com/news/id/6681295",
+   "t": 1796431803
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "us",
+   "title": "川普喊台積在美投資增至3650億美元！台積電急澄清：仍是2650億",
+   "url": "https://news.cnyes.com/news/id/6681257",
+   "t": 1796431370
+  },
+  {
+   "src": "工商時報",
+   "cat": "us",
+   "title": "美股｜輝達季報延遲、OpenAI成長放緩 2大疑慮引爆AI股賣壓 輝達大瀉近8％ 費半崩6.4％",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1Y1NNcXZiUm4wS1d3VlFPY1JicGdQTktuZkVMMzdZV2U2WjloZTJnVlNjcEdDUWxUTXFMT0dobzJOQnhETXlFN1ExSnFCeWNqWXduNzNUZk5hNHBWbEx3?oc=5",
+   "t": 1796430720
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "〈熱門股〉撼訊高階顯卡需求回補及工控專案 本周股價強漲逾二成",
+   "url": "https://news.cnyes.com/news/id/6680931",
+   "t": 1796430603
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "大立光11月營收49.79億元呈月減、年減  估本月出貨動能再下滑",
+   "url": "https://news.cnyes.com/news/id/6681347",
+   "t": 1796429448
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "us",
+   "title": "台積電美廠動土變「搶產能」現場！蘇姿丰、陳福陽齊喊「要更多晶圓」",
+   "url": "https://news.cnyes.com/news/id/6681251",
+   "t": 1796429448
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "us",
+   "title": "美股重點新聞摘要2026年12月05日",
+   "url": "https://news.cnyes.com/news/id/6680011",
+   "t": 1796429406
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "us",
+   "title": "SEC控Freedom詐欺 IPO直通車是假 欠客戶40億美元",
+   "url": "https://news.cnyes.com/news/id/6681287",
+   "t": 1796428858
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "營收速報 - 2026年12月5日台股中小型公司11月營收一覽（新增210家）",
+   "url": "https://news.cnyes.com/news/id/6681310",
+   "t": 1796428518
+  },
+  {
+   "src": "工商時報",
+   "cat": "tw",
+   "title": "台股大怒神免驚？杜金龍喊明年上看6萬點、年底先盯3大族群 親授新手「73配置法」",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tbGZGTmtmSWxuWlQ2cXM3Y3dSQ2ptc1dRYXl5eERMMkpDLXhKa1VqOFo3RkFfTWZPVTFIR3NtWHRrMXFWamdDMDNIYXUxTHNpWGtPMG56MGxOMlRlLU5r?oc=5",
+   "t": 1796427660
+  },
+  {
+   "src": "工商時報",
+   "cat": "tw",
+   "title": "台股年底行情看三道關卡！從記憶體到低軌衛星五大族群等買盤驗證- 證券",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaMnU0bHhucWFWWVhpVzNvLWJWYmZmQXhNU2RRWFdCN3JqRGlpUGRhaGtrVHR6UVMySEphUUo4OWZ0Ri1iR0NTQVZQQ01yYWsta0Y0WDdFN2VnTDMySFU4?oc=5",
+   "t": 1796425920
+  },
+  {
+   "src": "Yahoo股市",
+   "cat": "tw",
+   "title": "周末精選｜台股明年高點挑戰5萬3~5萬7 各大法人展望及選股策略一次看",
+   "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxQaG41UE5PLXVaLWpiMkt6ZEw0Mk5KUVEzaDJHclkzbUgtSTVtTVFMcWw1X25oTmhVSDZ3ZDVpYVhOR2RoTkRsd3ZncUZQdEVPLV81Rll5Y1pJM1loZUYyRk1CaEc2bEpwZXd6MksxRUtlTGVoa0pUOUFhY0E5UDQ0RzZwc21Wazl0NWltekRhSjR4SFZ5YnkzenNNcE9rOTktQl9BUXZkdUlsYlhrWFBHZ1NUY3Rzd2ctWEdHTE5hVENOQ3ZXQmlMWHBrOEt6Ty1vaW83VkZVWi1FY1Q2MUJURVdLbUFvWWNnMFdTWTY0VmlKZTVEYTFKZHRPZEY0cEgtaG9vSkJ1aHpDMlBaUU1tX1pFSzNXbFVYX0NEX1hCMnF6RkI0Q2RhblVvMkZqb25BcXZvTHZLZDkwbHBMTDE0MFAwTDJxYWw0VFA1bXZuZFp1WXdXZWRiWGpmYTZLRExPNEp2ZEhfUV9zTHNnWk4wNDFCRXRxT3YyRGJnNUNGU2hJeXFzX2JSR2FMN3l6RjlNVDU3UVY2X2t0eTFtWUFhMFdvbkRvR1lPeUE?oc=5",
+   "t": 1796425491
+  },
+  {
+   "src": "The Block",
+   "cat": "crypto",
+   "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
+   "url": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
+   "t": 1796424641
+  },
+  {
+   "src": "CNN",
+   "cat": "us",
+   "title": "Weak November jobs report reverses strong gains in October",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTnlwVW1WMXlpXzBrdl9XcUVlS1l0SUxTamhqZW9obVhLTEk3MlNvdGpROWx1NXNtSVM3X0M0RXJpV0txQ1dTYXlfUGFzUXd6X3dOcHJaNUJXcnlTOVI2cHA2Y2FPelZsamk4cXlJdlo1QjVzWUpzNGFzY25GQm1NbGtrOUhsSXd6d0VPTmk2THIwMjdUbHo5VkI4cVJJMnNiS3Q2RzZCaWdmSUI2NVl1bE52cw?oc=5",
+   "t": 1796424596
+  },
+  {
+   "src": "Cointelegraph",
+   "cat": "crypto",
+   "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
+   "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1796424366
+  },
+  {
+   "src": "富途牛牛",
+   "cat": "us",
+   "title": "美股收盤| AI交易再受衝擊，芯片股殺跌拖垮納指，英偉達重挫8%；Anthropic逆勢再漲4%，本週累漲37%；黃金走V，比特幣跌破5萬關口",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY2tfa084X01KaFp3bU9mT0d4eUNzbkRYYTRCcDdiYVRnTjlnMC1XNTZRYkk0N2huVkVEYW9nWTNNRU9fTnVmSm5rQVNtRmEtVkNkZ0Iyc0wxVUFHaGVWVUg5Q1dIbVNxdjQxX0dYQzVXVjBxaTFBT2FlZzBrLVpDRkNVa1NFcEVnYWdDYlJiVnpIUmVBaHhCbXR4MnZKSXc?oc=5",
+   "t": 1796424184
+  },
+  {
+   "src": "自由財經",
+   "cat": "us",
+   "title": "美股收盤》美股全收黑輝達重挫近8％ 台積電ADR跌4.69％",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91eTFNT01PU0kzNUJNa1J4dEdTRExfY18yYllvRG40WDJROW1YYVoxUld5cUNsQ3dSd0UxWXdMTzRaWnJ6MG9CaE1ORTlyNjRIY3BycWI3OU5NTW1FRWUw0gFkQVVfeXFMT2hNcG53TTA4d0FpZ2x1c0pZckZPRng2QmxVbHR5elpsdm9GeWFrT29qRmFxRmJUNGNkMXJfdVdQbjlMaEZEMzNXV0tlLWYzQ3VONUI5eFdvVHVSSDllWXo2cWFhNg?oc=5",
+   "t": 1796423798
+  },
+  {
+   "src": "CNN",
+   "cat": "us",
+   "title": "Nvidia delays filing key financial report as it investigates CEO Jensen Huang",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaVJrb3NiSEx6ZmJ1TnJGSXhNMTNXWDdjTjByVVlqMEhhSFZoX1o2M2JBaGZEZTZnOHZjYkw3S3Rqd0NOSjZIOVNKeHB1SENPdVlNdDZiRFlqSE9qejZhR0tVNEtmYURWZVpVN1NsVFk4YmpLYzZfNE96eHJNbmttSWxZM3dNSXU1NkE?oc=5",
+   "t": 1796423071
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "us",
+   "title": "〈美股盤後〉非農意外爆冷 輝達下殺近8% 台積電ADR跌超4% 費半崩逾6%",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xOVFZS2h2ZjNzVGJDd3V5TkIzOUtCc2k4cFFiMk16V1cyVU5aTTNXa2pxa3ViTUFIYm5ZRXp6MnN3Y1Y3UVJ0VW5lby1BOUU?oc=5",
+   "t": 1796422638
+  },
+  {
+   "src": "Yahoo股市",
+   "cat": "us",
+   "title": "輝達季報疑慮引爆AI股賣壓！美股四大指數全倒 台積電ADR摔逾4.6％",
+   "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxPVW9jUHZvVm5QZ2dsN3ZGME5EX1RRcVNXWnRsWlN1Y1lQeDVjV1JGRnc2LU91NUxJVUw3X0g4TTFsZ2xhb3RsOGpMYXJVRWRsRl9lLXF0aWpTRzlGUjJVR2pqbEljLUI1U1QtRjlpTkUySHR6ZTlJUG5lYWM3YjBzYlBfRWZ4ZkREcVZMd0NUTy1SbTlsNHZ6SVFuR2VGbUFHa3R0TnNpWGJURVlHbnliQ0xUejRQOVNhOTlpVmhmWVgtUWNidjl5MllzRFFFQXBjR2pNNFFPZks2RV9nenV1d0pLQndlYjB2Y3k3N0tUN1UyS3c1V20xT3V4aVhCZE52SzhYalNsalYzREI3MDNVNUJYbXYtSXJiMXc3RTU1b3pvUEo5NW9PUEZaWVdmMXN3UlRyS1NmRzFfb2JzaUpVeHBNS1B2cGIwU3ZpbXFZTHFXX3l1bGFxUVVHcmY4OERKeExTRW1BQTByV1JzX09BbV9EYmFTNE1yaGZTd2NhLXVfSExrdHk0Ng?oc=5",
+   "t": 1796422577
+  },
+  {
+   "src": "Morningstar",
+   "cat": "us",
+   "title": "Dow Jones Top Markets Headlines at 5 PM ET: Job Market Stalled in November, With U.S. Losing 6,000 Jobs | U.S. ...",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMjgxWDJxUHI0WWhISGtXbExwWG03VWQ4YzlxQkM0WkNjNFNWbHRlT2VLZ250UWdaMm0yU3R0VkxKNkhHNFFzQUdRVlFybzFUckpQYmNKWjVjaFJ0WTBVdXhTbVM3OFV6SXJhYUExRGtfaHR0enpzbVUyS2R4NHBqN1FyaWpOcDRGeU5ObnkzYlplS2h5V0sybDN5aG9ESmQ1VnVLYXFQZ0p6LWtIejJadnBQSUptZDRGNHRzQjZ5VDBWMGh6ejhBMlhuUzAtWFEtMFcyenZLVGFaYW5uZDhEaHdueC1raFRPdEdLN293?oc=5",
+   "t": 1796422500
+  },
+  {
+   "src": "The Block",
+   "cat": "crypto",
+   "title": "Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
+   "url": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
+   "t": 1796422411
+  },
+  {
+   "src": "Decrypt",
+   "cat": "crypto",
+   "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+   "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
+   "t": 1796421962
+  },
+  {
+   "src": "Cointelegraph",
+   "cat": "crypto",
+   "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+   "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1796420913
+  },
+  {
+   "src": "The Block",
+   "cat": "crypto",
+   "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
+   "url": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
+   "t": 1796420805
+  },
+  {
+   "src": "Cointelegraph",
+   "cat": "crypto",
+   "title": "Binance warns Chrome flaw could expose Android users’ saved passwords",
+   "url": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1796419132
+  },
+  {
+   "src": "Decrypt",
+   "cat": "crypto",
+   "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
+   "url": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
+   "t": 1796418303
+  },
+  {
+   "src": "CNN",
+   "cat": "us",
+   "title": "What November’s shockingly weak jobs data means for you",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWThYekRnVVlXYzJHSXVtdXdmYTNqbEpIQU5VWGVWYWJrZXJXY25VVDg2R0FUUk5YZHpwMUZlT25pNnJBd19XRHhFd2hvQldNSy1hZktiMnB4VzFBa3ZBQ0J0YWRUVmFBcDR6RF9TdXZJdzVScF9uWFBJQ1BtRkZqNkhTOHFhdHhweFVOXzBtdFFIUQ?oc=5",
+   "t": 1796417865
+  },
+  {
+   "src": "Cointelegraph",
+   "cat": "crypto",
+   "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
+   "url": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1796416785
+  },
+  {
+   "src": "The Block",
+   "cat": "crypto",
+   "title": "Democrats push to block World Liberty Financial bank charter after crypto turmoil",
+   "url": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
+   "t": 1796416663
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "台積電亞利桑那擴廠動土 魏哲家笑喊「沒晶圓可分了」 蘇姿丰一上台就要貨",
+   "url": "https://news.cnyes.com/news/id/6681103",
+   "t": 1796415831
+  },
+  {
+   "src": "富途牛牛",
+   "cat": "us",
+   "title": "熱門板塊速睇：美股盤中星際之門概念股走勢疲弱，Arm Holdings領跌",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBbG13SXFPR3MyUjVwM0lTcmRjdzN6WEdhX3d4MmpueGpBd0JPSEFxeE44ZHVXOS1KYWtGUzQxSHF4RDJDaFNwQmt5MC16b0p4QmFqZg?oc=5",
+   "t": 1796415821
+  },
+  {
+   "src": "Cointelegraph",
+   "cat": "crypto",
+   "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
+   "url": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1796415303
+  },
+  {
+   "src": "Decrypt",
+   "cat": "crypto",
+   "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
+   "url": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
+   "t": 1796414766
+  },
+  {
+   "src": "CNN",
+   "cat": "us",
+   "title": "Need a console for ‘GTA 6’? We’re tracking PS5 restocks",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BMjBCajNJUmZ2MFhKeU55YWFOY00xMzJTRDZOcTdTNFNBczU1TDB2RUVKbnl3eEQxMHcwSXNfT1ZqNDlMd3RtTUt0ZW9vNlBKNTFJNGl5TVFXVURuYzNJTWhOcmdTSHFMX3J4eHVrWjZScmdMNHc?oc=5",
+   "t": 1796414400
+  },
+  {
+   "src": "Cointelegraph",
+   "cat": "crypto",
+   "title": "Token Terminal to acquire Artemis’ crypto data business",
+   "url": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1796413930
+  },
+  {
+   "src": "The Block",
+   "cat": "crypto",
+   "title": "AI threat is ‘equally, if not more worrisome’ than quantum threat, Aptos CEO says",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668",
+   "t": 1796413240
+  },
+  {
+   "src": "富途牛牛",
+   "cat": "us",
+   "title": "熱門板塊速睇：美股盤中光通訊走勢疲弱，Coherent領跌",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3Vkdfdk5VUGdleDR3MUJSakU1eUtMUmxma280QXZuaHpuT2FGakNtdjFneU5VeE55RkRucXdXQ1pnbHFLY0w0QVQ0MmpWN2RPdFlEZw?oc=5",
+   "t": 1796412825
+  },
+  {
+   "src": "The Block",
+   "cat": "crypto",
+   "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
+   "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
+   "t": 1796411759
+  },
+  {
+   "src": "CNN",
+   "cat": "us",
+   "title": "symbol__ Stock Quote Price and Forecast",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZNWtmeTJfeHYwcUpkdzZxUm9TdzZ3c0dMQ0VaWl9uU3BVenpVOWNIY3d0aXNIZHFWWVM0dDFVYUFlck54Y2ZVSVlBd1NIRHly?oc=5",
+   "t": 1796411616
+  },
+  {
+   "src": "工商時報",
+   "cat": "tw",
+   "title": "台股12月「十年八漲」！年底作帳怎麼挑？投信加碼16檔、法人點名5大族群- 日報",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJVm9Lbm4zUnZVT0tsVTlONTBVenBQN3hubmFTVkExN0VsaWlTTThaTEpkX0FRNVk3UG9SVkpETUtXV1lLQmh2OEIzamxQSm5hVXFGaTFyY3dWaWdROGow?oc=5",
+   "t": 1796410800
+  },
+  {
+   "src": "工商時報",
+   "cat": "tw",
+   "title": "台股跌逾千點國家隊反買超302億元近5日同步加碼哪13檔？這檔逾萬張居首- 日報",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NZno1NjlFVnl2djloMjhUYzhIZnJwZlFna3lpVEJqcTM3eC11NnluZG83czBlXzFZN3JsLUVHRGVmRHNlOUhNVzNpMFNpTEI2bnVnTUJoc1dqM3FkaHdB?oc=5",
+   "t": 1796410800
+  },
+  {
+   "src": "工商時報",
+   "cat": "tw",
+   "title": "鴻海、廣達等16檔盤後零股以跌停價成交台股下周怎麼走？法人看6大利多、40K有撐- 日報",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VLXV5dUFVSVhlUmJrV1FRaTBYbjlETDJFYXRvUzlBc09KNlVQTGZKdlpZdzBIMXVTMHV4dTFBX0ZkODlkRUhteGRUTFlma0psYTNCZi12c3dYVXJGU0o0?oc=5",
+   "t": 1796410800
+  },
+  {
+   "src": "工商時報",
+   "cat": "tw",
+   "title": "輝達風暴波及台積外資持股降至7成以下- 日報",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UZndQY1Vic1B6M053cWg5VElJNTdUa0QwME0zSFdqUWRaMk9xVm9IejdsZks2NkQ1WEFVV1RnYksxeDR5c1I0cXMxTmdsdEhWd2Z5WGtUUlJ4TTluMEZv?oc=5",
+   "t": 1796410800
+  },
+  {
+   "src": "工商時報",
+   "cat": "tw",
+   "title": "3.9兆元、5檔台股ETF換股揭曉！台塑重返臺灣50 元大高股息納台塑化、刪聯發科- 日報",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UeVhkM3cxREtYVFlRWWZseVF0MGMtN3NJOVM4ZVNlSzVYLWpTTHRrN3MwMVhTVmxwejA1OWFsOGNDOEhBLXlVUnFvRHFrbWJSVmZrY2dUcFctaHQxWndF?oc=5",
+   "t": 1796410800
+  },
+  {
+   "src": "工商時報",
+   "cat": "tw",
+   "title": "台股反彈氣虛… 12月已有14家祭庫藏股- 日報",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1obEI4WTlXblc4REpvRDVyTjRrUTZPMlVzNjVMWExWUk5rVmZEbWpUczlKWnpaejhETnJiaDVKQ0dQVTlhU042YkJVcF93NnB3YU9hVVJ3S3dRT1h0VHpz?oc=5",
+   "t": 1796410800
+  },
+  {
+   "src": "Morningstar",
+   "cat": "us",
+   "title": "What Does Lennar Corporation's 6.73% Stock Drop Mean for Investors? The Law Offices of Howard G. Smith Outlines Securities Fraud Class Action Lead Plaintiff Deadline",
+   "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOeDZucDBtbktPbWRkRUo3MnZhc3ZuR1doOXA1UnJjenJJUGo4bjV1U2RCYjlGSXdvV2tmLTBKMFZEUS1kMm93VkliNTMxd0FDdEd0MnVSdGR0X2tUclNxOFlzd21JLTNXazYxNm9LMWhrRkMzZEZld0hQWlkyX2VpTzJCRnhoX0xTWXFibFhKZTh2TFVqc3A4VDM1dHl1bk1WM2lObEVqMkdPbjdIZ1JMOGY0WWRlem41Yktud3pEb2lIUEE2MzJ5MTFPeHRwTmM4cFVOdUROc21lbUk2UVNVQTRhMnlheWhySkZNTTlrYkNvQjFsVHlyb1Z6Y1RjcW5Nb3ZvVDlJcE1OVDZQZ19STW0yd3lxY0RNbVJFNXB2S0R6cU5JMUExR01qbnpBTVd3UXhMZXhKVFkxV2NRbUhHVThzZw?oc=5",
+   "t": 1796410800
+  },
+  {
+   "src": "CNN",
+   "cat": "us",
+   "title": "JPM Stock Quote Price and Forecast",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1aWp3QkNGcnZrLWNLMmhtOV9CUnpqNGF5WlFDMTV2VEt2bmtYd2hSUXhONFZlaWluY1NrenVST2lTZ3gzU1dNek05anp0MGc?oc=5",
+   "t": 1796410590
+  },
+  {
+   "src": "Decrypt",
+   "cat": "crypto",
+   "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
+   "url": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
+   "t": 1796409899
+  },
+  {
+   "src": "The Block",
+   "cat": "crypto",
+   "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
+   "url": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
+   "t": 1796408531
+  },
+  {
+   "src": "Decrypt",
+   "cat": "crypto",
+   "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+   "url": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
+   "t": 1796408147
+  },
+  {
+   "src": "CNN",
+   "cat": "us",
+   "title": "Five killed in incident at secretive Russian nuclear facility",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYTBkYVlmLUFjeHI2NWE2UzE4Z1ZDRmg3WHk2YVhaekt1UTZ2RENVSWlSMUxIdk0wNXVEQjM4UVgwbzl1Q0VYTEgzOFo0QjlTamFyUkM0YnJuTHUyTnBacEJoeDgxN3UxSFR1eHAtTFNsaHBkdUdfYjNRVkU4SUQ1cGZKeTB0Zw?oc=5",
+   "t": 1796406602
+  },
+  {
+   "src": "Cointelegraph",
+   "cat": "crypto",
+   "title": "CFTC sets out public-interest test for prediction markets",
+   "url": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1796406529
+  },
+  {
+   "src": "CNN",
+   "cat": "us",
+   "title": "Off-duty Minnesota police chief killed in community still reeling from last year’s school shooting",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HMk9WMTVrYVNrcVBwQ0ljV1g1RGo0aHQ2WmZOQUlYcFdpejJJbmN5SnhJX2hYbHl4TEdCSENaSlJrdUNqOTFNbDFUQ1A5WlJCaC0xZFRxSWVoSmRqVzNzemRMbGpjaUJEQ21ZaTFjVGU?oc=5",
+   "t": 1796406353
+  },
+  {
+   "src": "Decrypt",
+   "cat": "crypto",
+   "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
+   "url": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
+   "t": 1796405763
+  },
+  {
+   "src": "Cointelegraph",
+   "cat": "crypto",
+   "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
+   "url": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1796404737
+  },
+  {
+   "src": "Cointelegraph",
+   "cat": "crypto",
+   "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
+   "url": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1796403777
+  },
+  {
+   "src": "Decrypt",
+   "cat": "crypto",
+   "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
+   "url": "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin",
+   "t": 1796403430
+  },
+  {
+   "src": "鏈新聞",
+   "cat": "crypto",
+   "title": "投資理財 | 第 804 頁，總計 804 頁",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NcDJWRktBZnl3UEJ5SGh5TUdaTk1sdjVqYnJyVHVKbEdlUEJDbTBlU0x0UGpRdGp4aHVCQTBBVWdSODM5a1hRNDdURWVseFljcW1KMHlrWG9hNDR3?oc=5",
+   "t": 1796403226
+  },
+  {
+   "src": "富途牛牛",
+   "cat": "us",
+   "title": "熱門板塊速睇：美股盤中CPU概念走勢疲弱，Arm Holdings領跌",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5nUThjeVNvdEVpT3RxRjlicVJMLVgwTU1GdHFFMWVjc2FsN0JvQURxRmhqMm15RVplRWRXQ0JRVG9Ucnd5M1FCM2ZDRGdZZ3Y4ZmtxWQ?oc=5",
+   "t": 1796403176
+  },
+  {
+   "src": "鏈新聞",
+   "cat": "crypto",
+   "title": "輝達東南亞核心夥伴偉仕佳杰遭踢爆：中國國資持股、董事有軍方背景",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6dWFxNXk0eDZhd3hKWHNHYTAxZGl6SlBpWFY0d01vTG53NElfbUg1NDdici1POHZyb2g0eUhvUUFzdVF2VVFtYlJGUHFaR3NSdWpuUF9fOHhrR1hZSU1jeWI0ZEFCWjdBaFhkcUUxYU9qMlR2cnc?oc=5",
+   "t": 1796403048
+  },
+  {
+   "src": "The Block",
+   "cat": "crypto",
+   "title": "CFTC moves to cement sports betting oversight with public interest rule",
+   "url": "https://www.theblock.co/news/regulation/2026-12-04-cftc-moves-to-cement-sports-betting-oversight-with-public-interest-rule-450651",
+   "t": 1796402951
+  },
+  {
+   "src": "CNN",
+   "cat": "us",
+   "title": "Number of billionaires grows at highest rate for five years amid AI boom, banking giant says",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWmtkNFhoU3Q0YXJNSTN2RkFfT0RkWTlQZHU5MVJwd2k2ZzRTaEJicDZwLUNTcFRmQnVjWVBQakhCMloxNTE5bWdFd0RncnB2a1dud0hrZi1hZDE3Y0tLTUozd2JuenJlYnFUTWdlMXEzZjk1VVFNcV9nVTVQakdTeHhsQXo0eG8?oc=5",
+   "t": 1796402676
+  },
+  {
+   "src": "The Block",
+   "cat": "crypto",
+   "title": "F2Pool cofounder backs post-quantum bitcoin upgrade as developers target January proposals",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176",
+   "t": 1796401731
+  },
+  {
+   "src": "Morningstar",
+   "cat": "us",
+   "title": "The Best-Performing Funds in November",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83OWt3Q0JMWDR4d3otTUFyU0xvQTVWR01ybndaalVid0E4YkpvQ0I2NUV2VjhHN0lXcnI1MGdmWjFuaW93dFo3Y3NaaWhmUWxuRmhLUmxjZG8wQUVQd2Y2M1pnTWFaUFFEWHRrT2E2V3dyUWd5NVVWNS1KdjRWZw?oc=5",
+   "t": 1796401707
+  },
+  {
+   "src": "The Block",
+   "cat": "crypto",
+   "title": "‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629",
+   "t": 1796401007
+  },
+  {
+   "src": "Cointelegraph",
+   "cat": "crypto",
+   "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
+   "url": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1796400000
+  },
+  {
+   "src": "The Block",
+   "cat": "crypto",
+   "title": "Espresso reveals ‘quantum-safe’ Bitcoin method behind unusual mainnet transaction",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-04-espresso-reveals-quantum-safe-bitcoin-method-behind-unusual-mainnet-transaction-450625",
+   "t": 1796400000
+  },
+  {
+   "src": "Decrypt",
+   "cat": "crypto",
+   "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
+   "url": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
+   "t": 1796399142
+  },
+  {
+   "src": "The Block",
+   "cat": "crypto",
+   "title": "Hyperliquid Policy Center files second brief backing CFTC in CME perpetual futures fight",
+   "url": "https://www.theblock.co/news/markets/2026-12-04-hyperliquid-policy-center-second-amicus-brief-cftc-cme-perpetual-futures-450181",
+   "t": 1796398896
+  },
+  {
+   "src": "富途牛牛",
+   "cat": "us",
+   "title": "熱門板塊速睇：美股盤中存儲概念走勢疲弱，希捷科技領跌",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGeDZOV1NHbFNxeTk2VXkzajlzczJFUXFwdFFPazBNd2dzaXJiaHA3VHBlQ1FwajlodWRqTTIwR3I0bC1KWjZOSk5ReWlXbDZ0SWk2UA?oc=5",
+   "t": 1796397600
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "crypto",
+   "title": "當 AI 開始挑戰現代密碼學：Crypto 究竟在擔心什麼？",
+   "url": "https://news.cnyes.com/news/id/6680911",
+   "t": 1796396492
+  },
+  {
+   "src": "鏈新聞",
+   "cat": "crypto",
+   "title": "Meta 技術長 Bosworth：會考慮做類手機裝置，Muse 當硬體中心",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14c3BzcDdZdDB1Y2c4c3ZTZ3R4ajFsc0MxVXFhZ0M3bm9ZOWU3cHZ1RUtJcVVxMUk2cExyVmxXSDA1OTM0R3czMWV4REpjUWlRZHM5RHVnRkt0ZGttbmFsMWFybzI0QQ?oc=5",
+   "t": 1796396305
+  },
+  {
+   "src": "CNN",
+   "cat": "us",
+   "title": "The Odds: Job Approval?",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pTjU4LURqd0VPZDNEYmE3Z01JUjBPazBneW1pWGFUeWFkVlRVeDM1aV9wbThXNDNQY3FScVZBd0x0UEV0OVdkMlhaUTZTYlNDT3VtRi1sX3hsOHhNZzRPUHRIOURtdWZ2NDlNcmtfd3pORUhtOXc?oc=5",
+   "t": 1796395873
+  },
+  {
+   "src": "Morningstar",
+   "cat": "us",
+   "title": "There are now enough 'buy' signals to bet on a stock market rally - but there's one problem",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNak1YQkhvNFV5NjRwN0FpVllnVFZEaVBrYnpaWWVLdHRiUXBkTEpyQ3dxSUlid0FTSW9YbnJDVUFUNG13eG05UlE2TWxSWE12OWo5TlJWbldxVmFBM0xwV0JhYTRUWlFoV3Jid2JxM0tLbDVSZDZUdGp5NHJ2RGRZd0N2ejNVNWFtWnQtb2RpTkZ3Z3lyTkRYcWhxLVhCVWJ2Rlp6cDJSVFBVY3c5NkZLS0VCZWQyNmZjeGt1OFB6bjJ2V2JnSGFWdWZuS3Nsd0NVUzZ1T19XT3NMT3c?oc=5",
+   "t": 1796395620
+  },
+  {
+   "src": "富途牛牛",
+   "cat": "us",
+   "title": "美股盤中追蹤 | Everli Global Holdings現升239.72%",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb04xc3VmcmJuT0RTdjV0YTZtTDNTMFRQSjM4X2diWkZiM28wZm9FOTVwUEtfQ053VjRGa1p3TW80TEM1N3J0ZHYya2toNUp1X1BuVVZTdmpZdlc0LVBCb1JMMV8wVmFlZFJIWEFWa3dSWi1VS0NfNmwxcDd4VmdSMWlNa3FISGZQMFlkcndRMHlYV0NQOUNTVzMtbW0yWUhpUUE?oc=5",
+   "t": 1796395500
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "crypto",
+   "title": "金色Web3.0日報 | 量子恐慌引發加密暴跌 BTC一度跌近15%",
+   "url": "https://news.cnyes.com/news/id/6680875",
+   "t": 1796394610
+  },
+  {
+   "src": "Morningstar",
+   "cat": "us",
+   "title": "A new memory stock could soon be headed to the U.S. market",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR21oeVdncW9OWjlNQU9JdVZxa3ZWdHNxaUN6SzFrUDMzRW9YT2xPazkzZWxUWlNlVEJCb0VmakJPN0ZLZ3QxV3llNmpGT2JWV0t1ckZQR042Q3FyUjlkYnRlYVk3bmNXY1FmNHgySFNYZ3pFdjFCTmp1OV9iZWZrNWR3Z2Y0b004eS1qVlI1cmFDZ1pLeWVUVFZHUmxtUnNZTnY2eHRPQ0lFRDNXUmU2ZmRmNA?oc=5",
+   "t": 1796394540
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "crypto",
+   "title": "美國非農意外爆冷、就業減少 6,000 人！比特幣回升至 5.2 萬美元附近",
+   "url": "https://news.cnyes.com/news/id/6680847",
+   "t": 1796392835
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "crypto",
+   "title": "比特幣大跌：如何才能安全抄底？",
+   "url": "https://news.cnyes.com/news/id/6680845",
+   "t": 1796392822
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "crypto",
+   "title": "直擊黃仁勛聽證會：AI教父走進華盛頓權力場",
+   "url": "https://news.cnyes.com/news/id/6680844",
+   "t": 1796392820
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "crypto",
+   "title": "ChatGPT四歲了：OpenAI卻很焦慮",
+   "url": "https://news.cnyes.com/news/id/6680843",
+   "t": 1796392818
+  },
+  {
+   "src": "CNN",
+   "cat": "us",
+   "title": "‘New avenues for corruption’: Democrats want answers from Trump on Venezuelan oil ‘gift’",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83ZVc1N0FVMlZPRFBweWk2OHQwRVVPb2N6U2JTMjBwMklzZmFwbEpjU3lYaG9Rc2JSOHhUOHplOUFkemg0OHhJTU50ajNQVlFtNjVobGpIX2wwWE4xRkVBZFlFczE3SnBBRk5XOXVmaFN6VHpOZ05WTFNpWFN4NjA?oc=5",
+   "t": 1796392816
+  },
+  {
+   "src": "The Block",
+   "cat": "crypto",
+   "title": "Ripple CEO says firm ‘moving faster’ to make XRP ‘quantum-safe’ as crypto scrambles to upgrade security",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ripple-ceo-says-firm-moving-faster-to-make-xrp-quantum-safe-as-crypto-scrambles-to-upgrade-security-450165",
+   "t": 1796392759
+  },
+  {
+   "src": "Cointelegraph",
+   "cat": "crypto",
+   "title": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
+   "url": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1796392140
+  },
+  {
+   "src": "CNN",
+   "cat": "us",
+   "title": "The US unexpectedly lost 6,000 jobs in November, raising fresh questions about the labor market",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1IYjU1WmFIUmNlMTZzS2FxdUFXeURDNFF6cjk4cFpYcjZFcWwybnlKQWJDcEhIWVQ0eWZRdTJ3NzZtT2RvV21rYkFmSTAySmNTZXRKSVJmRUFTRm5ScnpWQU1JbElKOW9XVzA1aDBzbw?oc=5",
+   "t": 1796391183
+  },
+  {
+   "src": "富途牛牛",
+   "cat": "us",
+   "title": "美股前瞻| 美國11月非農意外負增長，納指期貨、標普期貨跌幅收窄；OpenAI被爆營收放緩",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRnBVSDd5WDBsbXFRVlkzYmMtaVZ4Znc0QjlkSFNaT0haZ2xnTWVuZ2JGZXlCM0xnenYtUG5HLXdFV0F4T29XMzlvNWFqanNsV2plNjBhcUF5c3pHTll0RlBON2tpMFR5VWk1aHhqdUF2b3d3WDJxNXdDWmx5NVE0Um85WERjWW0wc0k1OUNfMzZoMXBNRGhfY1EweXRLVnRWRDRoM24wMl9ObUg0bEE?oc=5",
+   "t": 1796391000
+  },
+  {
+   "src": "金十數據／TradingView",
+   "cat": "us",
+   "title": "特朗普：今日与台积电会面，台积电可能在得克萨斯州建厂",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JdkxiZXR4ZEU4bjRNNWwyZXRqNDZuYnR3UUpSM0c4dFZBeEV3bkdSdGNLRHdXWGdRYkptd1dGLWdUWkFvYVdkOWk5MUFDelNwWV83MGFhZUNLb2lGV0VfNFo4ZnFUZw?oc=5",
+   "t": 1796390956
+  },
+  {
+   "src": "Decrypt",
+   "cat": "crypto",
+   "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
+   "url": "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january",
+   "t": 1796390267
+  },
+  {
+   "src": "Cointelegraph",
+   "cat": "crypto",
+   "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
+   "url": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1796389260
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "神盾擬收購創星電路設計95%股權 搶攻Memory Logic Die市場",
+   "url": "https://news.cnyes.com/news/id/6680686",
+   "t": 1796388733
+  },
+  {
+   "src": "The Block",
+   "cat": "crypto",
+   "title": "Elon Musk says bitcoin’s future is ‘good,’ sees ‘no immediate risk’ to crypto from AI",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-04-elon-musk-says-bitcoins-future-is-good-sees-no-immediate-risk-to-crypto-from-ai-450156",
+   "t": 1796387997
+  },
+  {
+   "src": "Cointelegraph",
+   "cat": "crypto",
+   "title": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
+   "url": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1796387920
+  },
+  {
+   "src": "CNN",
+   "cat": "us",
+   "title": "‘This is just crazy’: A plan to light up the night with space mirrors is facing fierce pushback",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOG9LQzJINDV6cDFFenVaS3JCRDBOQlJaNHgwaE1UT1h4dnVSYTMzVkpzZ0w0NjEwclhaUGZqVVhUczBDV1pSNU5mUElVbTk0czRoeGw3TmFraXlGS3hiTERFeDd4c29zZW1ueTdzT0djcGZnNmg1aGlOSGtULWI3UE1jUUw?oc=5",
+   "t": 1796387655
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "〈東典光電法說〉2027年毛利率拚續升達30％  受惠AI資料中心需求量增、持續啟動擴產",
+   "url": "https://news.cnyes.com/news/id/6680794",
+   "t": 1796387592
+  },
+  {
+   "src": "Decrypt",
+   "cat": "crypto",
+   "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
+   "url": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
+   "t": 1796387255
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw",
+   "title": "鴻海承租鈺德桃園華亞廠房 擴大在台AI產能布局",
+   "url": "https://news.cnyes.com/news/id/6680689",
+   "t": 1796386651
+  },
+  {
+   "src": "Morningstar",
+   "cat": "us",
+   "title": "Don't know how to respond to recent stock market swings? Here's what most investors do.",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQmw1VENTSkJTZGpYaV94eUtsdmdTTlFpRzhUUG9fZl9GbjhHNWRTT1VHMmFNMDRUemxvS1NnZ1E2Z1JZdGg0V09GaFdsenBHRjByNEhWVElfSmtUQldaQWpaeWhEbjBIY1hCN1JSWjdNR1BrbTZnM1V6SGlzbFZzcjk3Q2NxdmM3MmZqQWVGZkV2THJid1I2NWo4dG1YNkptUUNCbVdnR3NzTzN0SkdYUWpQZmJSd0xuaGxCS1Nub1pxdTJtZWs0Q2dJeDFVMG5JYnRtc0czcw?oc=5",
+   "t": 1796386200
+  },
+  {
+   "src": "The Block",
+   "cat": "crypto",
+   "title": "Bitcoin ETFs shed $716 million as volume spikes amid ‘largest capitulation day ever’",
+   "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
+   "t": 1796383919
+  },
+  {
+   "src": "Cointelegraph",
+   "cat": "crypto",
+   "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
+   "url": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1796381661
+  },
+  {
+   "src": "Morningstar",
+   "cat": "us",
+   "title": "NCL Research & Financial Services Ltd | 530557 | Stock",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1NMjZmTlpvdXpCaEdzcG9IdnJ6aEg4ZFM4OEVESzcxZHFYVWdpVzl1RTNoMVh1QXd5eTlVNndDdG1WbUV4ekhtZzlRMW5CY1ItbUpiUmF6Yi1LVENHZktLTmlTNnczNlFvV0toMkNzTVZkRGpsZUJZMFI4ZDA?oc=5",
+   "t": 1796381268
+  },
+  {
+   "src": "Decrypt",
+   "cat": "crypto",
+   "title": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
+   "url": "https://decrypt.co/384542/what-was-the-first-clue-sherlock-senators-grill-jensen-huang-over-china-chips",
+   "t": 1796380575
+  },
+  {
+   "src": "Cointelegraph",
+   "cat": "crypto",
+   "title": "Hardware wallet implants may share a source, Mark Karpelès says",
+   "url": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1796377224
+  },
+  {
+   "src": "CNN",
+   "cat": "us",
+   "title": "Swipe right on androids? China proposes rulebook on robot romance",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPc0ppTlBVd0VOOHA1YXBnWmxMZGdOUkZiTUxSWHBZeEdqdXNjM2VFX3lXUDFRbEszLXlwcEktRnNlWDIwa2dRUTdvbTNQMkNVSnFSZmtBbUk5UmFlZkwwVTdMTXhGUmhyRi1CUnYwT0FDWVNqSVNLd1BCNnVVRExOMHBfUUphQQ?oc=5",
+   "t": 1796372181
+  },
+  {
+   "src": "鏈新聞",
+   "cat": "crypto",
+   "title": "Anthropic 12 月 21 日納入那斯達克 100，掛牌兩週快速入列",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1aVktkamo2d2ZOemlZaFBDeU9vUnM2bmI5VjBnRU1jR25sU3dRVzNYSEZGWUVhdWJrRG5WT1Z2VVNic3hHdm5OMThZaHNMQUl4UE4yOVREQ2YxMDNSXzMyLTFyR1RKOHo1LUNGOGtB?oc=5",
+   "t": 1796370775
+  },
+  {
+   "src": "Cointelegraph",
+   "cat": "crypto",
+   "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
+   "url": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1796370752
+  },
+  {
+   "src": "鏈新聞",
+   "cat": "crypto",
+   "title": "OpenAI 營收傳落後目標，軟銀跌 7%、韓股重挫 5%、台股跌逾千點",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aQy1nMlRNMXg4VWMtZk9FY2NWWFlWc3E4bVZvY2E0eFBvSWtYR2RzaTlhMnNfOGpyOVBreUstR3p1UVM3WnYzZjU0d29seU1qVnRJUlI5R2FXU2xmUFBYaWxZcEplNW5tdDAyVlFB?oc=5",
+   "t": 1796370748
+  },
+  {
+   "src": "工商時報",
+   "cat": "tw",
+   "title": "台積電失寵？外資狂撤「持股創21年低點」 外媒揭真實原因- 證券",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqLTFFZDlyT2VpVHdYSW9GNXg3N1RjTlRrRmhLQVVPVG5CUU84SHNlRFhzTER2U1ktc3lJWUJZalA0NThNUUdHQ05JelZOMzh4LXJNcFhTc190WkIwRjhv?oc=5",
+   "t": 1796369820
+  },
+  {
+   "src": "Cointelegraph",
+   "cat": "crypto",
+   "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
+   "url": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1796368675
+  },
+  {
+   "src": "CMoney",
+   "cat": "tw",
+   "title": "2317 鴻海 - 盤後零股12檔權值股驚見跌停！證交所：交易系統都正常- 股市爆料同學會",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84ZVRwREdISXVMb2pwUFVjT1RHVEVpRFVYZk9abHpHWWYzdzJMcFNXNUFTN0FkaEhCQVNKMmlzNzR0djFfR0gwcTZyV0ZZeGlURWo2dXpDY1k?oc=5",
+   "t": 1796367648
+  },
+  {
+   "src": "CNN",
+   "cat": "us",
+   "title": "LLY Stock Quote Price and Forecast",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BaS1CbmRhaWdiSHo1UVJLMVlDQ3ZYN3ZCaEg4QUtoUmJKeEw2R1Ryek03SjhFdFd5R1RLV3BXaFRGcUFjVHdjdHNzTExNN2s?oc=5",
+   "t": 1796366454
+  },
+  {
+   "src": "鏈新聞",
+   "cat": "crypto",
+   "title": "金融消費者保護法 彙整",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUU4zTUY3ZDFHT2loLTdUTkxCVFJ2QjBFZExFN2Q2YjFqSWswZXdhN2ladnp5dzhhRWE4Xzl3amVmaUVidWxWd1dlRkhfdE8xRHFrV2JXRWVFVlU4WmVMRUNFTjdBWlRwZEx0ZWFzWVljcl9BaVF5eVhYYjV6SU12SERvMGhuWnpXZXdYdnBmZmpWWDN5SUZsb3BGNA?oc=5",
+   "t": 1796366183
+  },
+  {
+   "src": "鏈新聞",
+   "cat": "crypto",
+   "title": "FOFO 彙整",
+   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5MUF9ra1p6M2NjdWJkWVNvLThFWWJ6UWpfSGt5RnBCY2pkWWRYVzE5eTJ3ZEJPNHdFY2lmQlM1Z0E?oc=5",
+   "t": 1796364620
+  },
+  {
+   "src": "CNN",
+   "cat": "us",
+   "title": "DoorDash says customer data exposed in AI-assisted breach",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMXZoSHhzLTZNUVdoOWlWdHQ1ZDRORGxoaFhsYVdKN2dqRVpENHZqNEFBYk5YdFkxTzRkeXpObUtWbkgyRmFLWGJydWNSZlRGTFRSSFZYbnlLdGFXNldKY0l4c2lCZEFOd3YzN2FHQXhBb1FoR3lQaDZQT2FqOXBDOG1B?oc=5",
+   "t": 1796361403
+  },
+  {
+   "src": "CNN",
+   "cat": "us",
+   "title": "NBIS Stock Quote Price and Forecast",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5WRmRYVzNPYmNLLWxfM2FwX19kUUhxMDBIOUlPc2JtUUJsblhaOGNMYkVCaFMtYTdFN3R2bWluZ0VIa1pOUUdvakR0UTRHemd6?oc=5",
+   "t": 1796361029
+  },
+  {
+   "src": "CNN",
+   "cat": "us",
+   "title": "Jensen Huang’s surreal testimony just made things worse for the White House",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yMmhkY0Q4YUpEZVdzVGYyYkdGTW5tUVFnRmJXUTgtRms4b0pMQTA4NHhaMkJMcGxkUE5maXhyemM3TFhINFlDOXJsa0s0SEN2ZGVFbkFoLWNVckNJZ1JGVzEwRkY1aGRNckI1b0ctWlpnSkZiRWoza2EzcVFrQQ?oc=5",
+   "t": 1796360475
+  },
+  {
+   "src": "Cointelegraph",
+   "cat": "crypto",
+   "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
+   "url": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1796359979
+  },
+  {
+   "src": "工商時報",
+   "cat": "tw",
+   "title": "川普挺黃仁勳態度有鬆動！台股急殺專家喊別慌留意6檔作帳行情- 證券",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CY1NhVi1mVkxkSTY0cmlicDRtVDRnME14T2RaNUdCRmlaX1piSkkxVklvZ3dXSk1mcW1YR29JUWpDX3pRSXg5VENJcjF2Y05WSnZBUWNxLXZkWmk0MHk4?oc=5",
+   "t": 1796359740
+  },
+  {
+   "src": "鏈新聞",
+   "cat": "crypto",
+   "title": "日月光投控 (3711) 彙整",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfZmtkVmR5eGIxUElmRzQtTXBQLWl1MUJXM2R6SXF6bVFaYW0takJsZ1B6Z0hOXzQ5dG80ejV0UjgzUC1IWFNIdWl2bUFEemhLemRCVnNjTGprUllpV1czUTVIMW1DZklUMF95UnhCNjNWYkxpNnBJRks3R3BsZw?oc=5",
+   "t": 1796357763
+  },
+  {
+   "src": "鏈新聞",
+   "cat": "crypto",
+   "title": "不只靠輝達！日月光 CPO 估明年營收破 5 億美元，雲端大廠也上門",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9jV1RCTFJpNkN4RGJPQzNUYjZOelg3dlcxdjFlLU1Ja20wZmV6WUEwbjk3bGs0NklyeUFUckJhVTRySldlVi1LUE5n?oc=5",
+   "t": 1796356932
+  },
+  {
+   "src": "鏈新聞",
+   "cat": "crypto",
+   "title": "三星晶圓代工 2028 年轉虧為盈？Taylor 廠產能完售，卻吃下折舊重擔",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mdkxMUzAxeXZVUjMxbXpqMTNkVVR3czF2a3h5SVlNODUyMEl3Y0d5V2xHZERYR09xdWJHU24xVGVJV2pwSXN3X3BmbWx1S0VwaU1uMVoybkRaSXdNT1NraFR0c2FTS1pS?oc=5",
+   "t": 1796356787
+  },
+  {
+   "src": "鏈新聞",
+   "cat": "crypto",
+   "title": "IPO 彙整 | 第 15 頁，總計 15 頁",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE00QnlkRTNuZVZQNmxCOXJVVU1aM2g1STNCUDQ3THk2S3otS0E2NzVBX0E1TFk5RkM5TkNpaFlNaFNtU0gyTlNYNGhn?oc=5",
+   "t": 1796352945
+  },
+  {
+   "src": "富途牛牛",
+   "cat": "us",
+   "title": "華爾街日報：OpenAI年末衝刺增收，營收不及內部目標",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcUdDWHpYMEFiRjhJd1BYOU9udDBMdWw3c3dtQUQtOVRBT0NuRThpRHA4cDA1dVlLMHZCYlo0QXFici02WWxwR3FTVzlTYzJteUl4Wkt3TnhJci1uQ0hFZXU1UEs2cDBuOFJiU3duR1RET014UXc1X1NCRVFyck92ZjN6S1hkcDE0aWl3SDRSanZCVngyeUlv?oc=5",
+   "t": 1796352420
+  },
+  {
+   "src": "鏈新聞",
+   "cat": "crypto",
+   "title": "翱捷科技 彙整",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41TGFrQUo4QXRnTV9sMkpfZmhoREJMcFNvNEx5LTI2ZWlRa1djRFh3UU5ZeEZoZ3BqX3ROODluYmU0VVpJbk5hNG1ubjNZOTJWa2ZVTWNNMnNZeXpuOWpPeE9DWFgxSTdkckpZ?oc=5",
+   "t": 1796352097
+  },
+  {
+   "src": "CNN",
+   "cat": "us",
+   "title": "Sen. Warren on Huang: ‘That man was not telling the truth’",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeW5kQjk1cENxSmZMZGhsYm14azR4X2xRazBQcWMxNnVyUU9pVFJub0t4TkNTbFpqSzd6czFlZHZfdHFNVUVTTm5TVVl0dm5sdXNxdzFVcmJXSFdzZDB0RGNMVXRrUWFGZk43R1hKOS01RDJwZ2tmMEdZU1lxM2R1cWZpQzNrOXdBYkx0YjJBSDFUX2g1RHpEb0lsdlNXenB2NE9yc2hmWGUydw?oc=5",
+   "t": 1796349828
+  },
+  {
+   "src": "工商時報",
+   "cat": "tw",
+   "title": "資安及資服股逆勢大爆發、11檔亮燈漲停全球八大科技巨頭加速PQC轉型引爆商機- 證券",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94TFRIOG1aRDkzVldOWnNVZzZVcHBCRnk1Tkc3ZFNvM0trWXlJYmdtX3loYzBKNDYxUDJXcW05U1hlVXQ5Z1ZtNWNMNWJQYWtjR0tLU2JJZElxeUxRLVN3?oc=5",
+   "t": 1796347920
+  },
+  {
+   "src": "鏈新聞",
+   "cat": "crypto",
+   "title": "DoorDash 遭駭客用 AI 工具入侵，用戶姓名、電話、地址外洩",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlSUt5c09ZcnZEelAydDQ5MjdCa2JudjJvcmJjTVNEYXJmYkJ2WTlHY1E5QnBxZ0RMWmlyenkyVE5zeTBINkVXZW1Cc2RIdzN1cjZubFhPcFVOLTJmbVNTbFdVVXQ?oc=5",
+   "t": 1796347420
+  },
+  {
+   "src": "鏈新聞",
+   "cat": "crypto",
+   "title": "CFTC 擬管預測市場行銷與獎勵：網紅廣告平台要負責，獎勵先審查",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Ua1prX2ZzRzhHa3FLcE9PNGtpLVZpQ0hTcElDWmNNZTZ3ejI0b21XQ3QtVXdabF9zS2VwWWNETUNmcjFGcWN0UjUtbXZpYTFvT2tEem54RUdoRHZRU09ERGVnV0JrN0haQldYTG9ERlB0dVdiRVpFLQ?oc=5",
+   "t": 1796347348
+  },
+  {
+   "src": "Cointelegraph",
+   "cat": "crypto",
+   "title": "Trump signs law making data centers pay their own grid costs",
+   "url": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1796344639
+  },
+  {
+   "src": "鏈新聞",
+   "cat": "crypto",
+   "title": "美股與加密兩樣情，密碼學疑慮帶崩比特幣！",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBZOThHSmZsa0hQbUsxckc1d3NweVVpSmdEajdwdEhuMkxJNktDbEtuelNEbUxHcldiMHZJelBRaWlTcWwtWDdOZHJsU0dMXzF6SDJKWFFtVQ?oc=5",
+   "t": 1796344031
+  },
+  {
+   "src": "CNN",
+   "cat": "us",
+   "title": "Democrats just secured 260 House seats. Here’s what that historic majority means",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUHNzZ1hFQUZhZmxzOG1qT2FHNlJSdlhELWdNS05UcFhBd1c2MF8tb2FJSXdxSTI0R0xsam5TT3pvRkp6N1Iwak0yTXhOdUpjRE9pX1FSSGZ4V3pBMzM1cmJJdDhIdVBWdm5saGNqRnk5OVplYXpTbm4yZzlVT19LczZuMA?oc=5",
+   "t": 1796343600
+  },
+  {
+   "src": "金十數據／群益期貨",
+   "cat": "us",
+   "title": "金十數據全球財經早餐 | 2026年12月4日",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLS1pSFpITGJXMURUTDRyaVZaSzEzZFU0eXMzdDVJX3F2SGI5Z0hGSWh2MnJvZi1jWVNNUWd0VFFfZUJBZS1IZ2NlRnVKN28xTVlHNEVDZ0c4eS1UVkR0WDNaRUE1TWxkLTdDV3ZobXIzS3BKMUNSOTIzUFRUTDZCV1preFhQUjh3b25YZzk5SGxKZ25vWlNVM1YyeVdIZU0y?oc=5",
+   "t": 1796339103
+  },
+  {
+   "src": "Cointelegraph",
+   "cat": "crypto",
+   "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
+   "url": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1796336833
+  },
+  {
+   "src": "Cointelegraph",
+   "cat": "crypto",
+   "title": "Upbit parent co-founder tenders resignation over regulatory hurdles",
+   "url": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "t": 1796335802
+  },
+  {
+   "src": "Decrypt",
+   "cat": "crypto",
+   "title": "Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report",
+   "url": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption",
+   "t": 1796335563
+  },
+  {
+   "src": "Decrypt",
+   "cat": "crypto",
+   "title": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
+   "url": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
+   "t": 1796332562
+  },
+  {
+   "src": "Morningstar",
+   "cat": "us",
+   "title": "CIBC Earnings: Capital Markets Segment’s Performance Lagged Peers",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdlBtR1JRMG9LYkVxdDlVX1habTFOWGZ4b1FOMlF4WHRyaDdEWnFMQkdmaE1sd09DMnZ4NlFyZXpLdmtRVjl3b2ROQkJlNWpENXJjM3JOV29rZi1qdjF2cGlUQTdWSUpKZ3BlS0RNZ3UzZTFadXM4YS1mNGFzVlFsQzVZT1B4T0hmbF9ZcDFtT1RXdC00aGgxVXd6dnkzWmNielVzVjkweTdaNEdzdFZfUjVJSTVXZjNIRndSa0JHajdDNmRsQTZoR1NxSHdTUQ?oc=5",
+   "t": 1796330574
+  },
+  {
+   "src": "Decrypt",
+   "cat": "crypto",
+   "title": "Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks",
+   "url": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade",
+   "t": 1796330188
+  },
+  {
+   "src": "Morningstar",
+   "cat": "us",
+   "title": "What to Watch for in Broadcom Earnings as AI Jitters Pressure Shares",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSVIyd3ZGUVdxRERpaUdJMDFjMm91T2RMampaWjB1MFNJWWlpVU9IN2ZGTlBiYnNNVF9GUTk1djNsWGxLQV9XQTYxYXQwdm9qdDdnYkFpbEtLNEQzcWRzS1dqcHhTd3VnaUNtUF8yYVNNX2JaeE9vdU43aktxdUVlVVZ6MHY4ZnpWT3JRdEcydGY2SGhM?oc=5",
+   "t": 1796328834
+  },
+  {
+   "src": "Decrypt",
+   "cat": "crypto",
+   "title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
+   "url": "https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly",
+   "t": 1796326682
+  },
+  {
+   "src": "工商時報",
+   "cat": "tw",
+   "title": "台股股災後新主流浮現！投信鎖定16檔強勢股這檔飆漲37.68％居冠- 日報",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sUWFyVGR4U3EyNkgyVlgyaDBJeGYycURCOFlrcnRNUUFmdzFTdUhkVThVQUczcTlEQXRjbzVVOHhVZGNnTFdsZXdDQ0ExN1d2MzVrUjVpTHkyNGYxbmhB?oc=5",
+   "t": 1796324400
+  },
+  {
+   "src": "Decrypt",
+   "cat": "crypto",
+   "title": "What Is Lattice-Based Cryptography? Inside Post-Quantum Security",
+   "url": "https://decrypt.co/resources/what-is-lattice-based-cryptography-inside-post-quantum-security",
+   "t": 1796322962
+  },
+  {
+   "src": "Decrypt",
+   "cat": "crypto",
+   "title": "Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics",
+   "url": "https://decrypt.co/384507/satoshi-era-bitcoin-stirs-oldest-ever-dormant-coins-move",
+   "t": 1796321094
+  },
+  {
+   "src": "Morningstar",
+   "cat": "us",
+   "title": "The internet has an encryption problem. These cybersecurity stocks could be the biggest winners.",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOejgxNGdkeTVTU0NfczJHN01kSFMzbHhzUUZpV01ncEs1LXVyMm92UkxidUU2N3o4OGNPZ0lJcGNIYlJNUlBLanJSUlJyS3Y5VEtBcjZDRnBKdFFaQXVVUS1lQlVoa1BCRld6YVhrQ09pS0RqamI5YllrTjIybFhWUHFzdzVwMnNRYUwwQkZVR290WXdOUGowOTNpS1JPdzNPXzhib3NZaWZWZ2kzS0gzQzZmUTRGQ1B1MnRUcWxsWi1hcTBmZHlNNUYzeWh0NVhWa09HMTVGYTVrOVBERGozT2hfX0dDdw?oc=5",
+   "t": 1796320320
+  },
+  {
+   "src": "Decrypt",
+   "cat": "crypto",
+   "title": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
+   "url": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
+   "t": 1796317127
+  },
+  {
+   "src": "Decrypt",
+   "cat": "crypto",
+   "title": "This Week, Crypto Remembered What Its Name Means",
+   "url": "https://decrypt.co/384485/this-week-crypto-remembered-what-its-name-means",
+   "t": 1796315462
+  },
+  {
+   "src": "富途牛牛",
+   "cat": "us",
+   "title": "美股下週邁入23小時交易時代，亞洲投資者將迎來哪些變化？",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOU01GY0N5a3FiYXhndENQVlVqa1NVcGxFVDJQNWpDVWhyVGV5eXNLZ1RoRnZrbTlucUlkWUV2RTNkVjRlX0ZmbDBLVnFnNEhXNUR6VXdjT1RiZ1U2d00yQlhtbzBxNzdrNE1sbFY2Vk9Rd0YxcEpuLXV2aW5GSnlnOXgtT1dxbmVTaWFmUUF5UXd1LTQzbnc?oc=5",
+   "t": 1796312400
+  },
+  {
+   "src": "富途牛牛",
+   "cat": "us",
+   "title": "熱門板塊速睇：美股盤中存儲概念走勢強勁，閃迪領升",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DSzVOenN0aWllZHQwTlVCM0dzaEFxTDRSZUFuV0tZbEhBQVZfZm0tN2E1TGE3ME40NU9JamNSUjBXRUdMaFRkNjN4Yzc1MW50Z2MxUw?oc=5",
+   "t": 1796311800
+  },
+  {
+   "src": "富途牛牛",
+   "cat": "us",
+   "title": "美股光通信、存儲概念股盤初走高，Lumentum拉升漲超6%，邁威爾科技漲超5%；閃迪漲超",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa1JTbzdKemxQVjhnczZKR2ZDbkhQX2RXWFlLTlE4bUVXcGxtQW9LTkxTX2x3S1FYa0lvUzBMNVM1amlLWHFZUjlIbHo4RVZlZ3JrVnFyV1JlU1dBM213VlVnekhaRTJFSzY4MzFGcV9WaEd2QjMwZHI3blRVeE1lczlUVmtJUE5JY0ZYeWdZMTg5bEdiYW00ZmZ4OXZCaHd6Zjg3OTRzcnJOSUdIVDFMNjhzQjI?oc=5",
+   "t": 1796308920
+  },
+  {
+   "src": "富途牛牛",
+   "cat": "us",
+   "title": "摩根大通交易台維持戰術謹慎：美股反彈會有，但還不會變成可持續上漲",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLWpuc05BREtGa1hpWEJsemhUdVlPbVVQYnRUd1JqQTR0QVFWRGNSTGlaMXctblFxZVdsY19jaEZNMnN2MWZJN05YRk5rdFpfMEt5M0VoV2g0dk1hRzlPVVhPTWkyelF4QzdWQmI2R1FSQVdwYXlpZWFvdzlpUEJoMWNZTU9lN19TdW5sVXRMenAzSEh3Ni0wOUUxUXh2WGx1bGhORDJHTXRpS2dOUU9kYQ?oc=5",
+   "t": 1796308260
+  },
+  {
+   "src": "Decrypt",
+   "cat": "crypto",
+   "title": "Polygon Brings Its Cross-Border Payments Stack to Coinbase’s Base",
+   "url": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base",
+   "t": 1796306463
+  },
+  {
+   "src": "Decrypt",
+   "cat": "crypto",
+   "title": "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE",
+   "url": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape",
+   "t": 1796305964
+  },
+  {
+   "src": "工商時報",
+   "cat": "tw",
+   "title": "高盛指「這檔」晶片股跌夠深了！將有逾50％大漲空間- 國際",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Ea3pHUGk2dUMzbmlEVmk2Ry1wejRsaWdkNjk5X3V3eVI2MW9EOWc0Um5PNnVlaEd5bE9wX05ybG93a09va09pWUQyc1RYbDNEcXhseDFzVGJlcEhBWVFj?oc=5",
+   "t": 1796304660
+  },
+  {
+   "src": "Decrypt",
+   "cat": "crypto",
+   "title": "Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now",
+   "url": "https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now",
+   "t": 1796303981
+  },
+  {
+   "src": "Morningstar",
+   "cat": "us",
+   "title": "Netflix: This Stock Rarely Trades at Such an Attractive Price",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSTRmNjJUdUFQS3dvQnVwQWNpWG42SFR6TmtNUjB2UXF2a0lEUkVBWWZlb0pzTDkxazZjQjJPd3M4OEwzOTVpNVB1WGFVUk5ITUc5dkhMa2U5N2FxTzR3amowNTZpTjlSQy14dWktWm13RDdwX255bnlGRWZscEZyVnVBeDNOMERFWTRCcTVNSHE3OWpxZDFJelFKZFlYRGRCLUpv?oc=5",
+   "t": 1796296372
+  },
+  {
+   "src": "Morningstar",
+   "cat": "us",
+   "title": "Lennar: Berkshire Hathaway Sees Opportunity in This Undervalued Stock. So Do We",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR1Z2bDM4U2puSnFGMVdjQ1ZkX0tsR0Rqa1FiUWhTLWlFYVhuYk1TZjRRTTRYY01HUTVuN3lLOTFhd1ltSmZnM2hpUkVUOFlqNXVuR1ZZcEE4OTIzdi00eXFKVGtYemRMNmRwQVI1aVRTRFU1d3F6OHJqdmM4aUpGVW5BNGpBb0JJT2tCZlo4a1pERUlhY3EyQTVhWUsxOVFDWnFPOA?oc=5",
+   "t": 1796292457
+  },
+  {
+   "src": "Morningstar",
+   "cat": "us",
+   "title": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns on encryption danger",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVlN6dTNoZVNLanc1RlN5cXBjM2dnbTk5SktkamRPdjJoelpBbXBpZElpNXpUN042bl81b2o3WVJuZU02VmlQY3pRbHN2ekh5a0U0TFRPdTVPSWtobWN2VjNZaFFKSFgwdngxbk9uV3Y3NFlQaGcwTWZXS2E5ME40RlVvbmtJT1V6NS1xREc5WTNWS29ueW5VSnRxcTYwbXl5TTZ3bmU5WjVJQTlseDJxQl9BdlJ1UUxrN3pjSEsxeGszQmQ5bHRnRXE3emE2SXk3UXFaWWZn?oc=5",
+   "t": 1796290320
+  },
+  {
+   "src": "工商時報",
+   "cat": "tw",
+   "title": "台股逆勢大漲791點！外資回補363億分析師：股災底部有望確立- 證券",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kRmF5cFdqUjFUczlQRGRDU2RkcGctbFhqdVNmYXhkaVVzZnBMZ3l5dy05cEp3UGJjZU1oM3gtVXBIeTNRV3JvSEFJU29GdVJqOTAtUVBxR095T2xwWHVB?oc=5",
+   "t": 1796282220
+  },
+  {
+   "src": "Morningstar",
+   "cat": "us",
+   "title": "Applied Industrial Technologies Inc | AT4 | Stock",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBPakRVX0p2eWZYZDJ5MXNObFhCWGg5YjBjQVM3ckNPTm10V1RXS1d5dmlBNjV3Y25iTGI4WFJiZGJZaVRJanp1TVMzMnRBd2tNLTdpVVRKV3pDdUg4QnpjVUlCODBIbGhKT0FDdkVqb1E3a0ZOc0FpbmVUZXQ?oc=5",
+   "t": 1796280810
+  },
+  {
+   "src": "Morningstar",
+   "cat": "us",
+   "title": "Asia Stocks Get Tech Boost But Gains Look Fragile — Update",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUHJvOU5OaU85RFcyYlJkQThCU3ZwWERUWFMyV0duLUNiTGhrWlBZNk9DeFdOcEU4M2FoYzlRWDk4VGl4cTBFMjlBNlBsNHJZYlh5X2t2R0V0T1ExRF81MzZWU1BkZkVZMVJkSllTdGFoV1hUQ200ZVJISlNlTWRIYVgzWWFzUThCMDlxQTBFY2V1eUxBNUNQYTc4ejRuUWdrT1dWS2VXdVFRS3luejU0YQ?oc=5",
+   "t": 1796279482
+  },
+  {
+   "src": "Morningstar",
+   "cat": "us",
+   "title": "Dow Jones Top Markets Headlines at 11 PM ET: Asian Stocks Rise as Tech Rally Resumes | Who ...",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUVUyOG03bXVZcXhrNVdQNERfQVJJdWpNemRrendoOEo0OFAzMm00U2tiV1hBb2RrTENvSi1iMm9hcDBfSVdWbXlXcTEtQ2ltTHdrZVc3T0swdFJDNVlNWXM5Z0NLSXpiSFhlTEptejUzVXViQ0EwdmFFaUhySVpFaWo5NUxnRFNZQ3VXem5YeVg1V1FQYnFIZElqYmV6bzFUdlc3T1ptVHVSMzVLZWRsNjNzYkFiVkphcVJoME9wY1E3MnowYW9sNzZ3NmJaYTUzT2stV2JGMU8zSWM?oc=5",
+   "t": 1796272158
+  },
+  {
+   "src": "富途牛牛",
+   "cat": "us",
+   "title": "每個人都將美股類比2018，這對嗎？",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQR1luOV9zc3cyTXllVDVzYXBqQ0RMX1VaYWtUcFBwb0tMR0hDNGRxYlp1Z0ZtMXNONDQ3VmFoUVF0dmZpVGd5elRDdnVlOGZVOGpROGROM1BmRGFhTDc4M2FpRU9XYjBjUlpwQ1JGU241RVVTbnRGWllCakxmMUt0VHZnX2NOa2JBWFhFNU1wbHg1MDdNZEtJT3k1MFA0RUE?oc=5",
+   "t": 1796269983
+  },
+  {
+   "src": "工商時報",
+   "cat": "tw",
+   "title": "台股11月崩4千點誰在偷買？MSCI新兵法人籌碼曝光「這檔」獲外資、自營商聯手敲進- 證券",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WT3VHLW91Tll1NGxoeEFhMFUzMXZFNjlDT1I4TjJ3R2w0V0FWOXB4SzRXYklTNmtDR09Dc1JrWHNRbzI2SXpLbkszQ195N1liQU5mcUQwOURrMVpnXzFN?oc=5",
+   "t": 1796264160
+  },
+  {
+   "src": "Morningstar",
+   "cat": "us",
+   "title": "Snowflake's stock pops as blowout sales forecast outweighs earnings miss",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWVpGM3d6MkdpX1MxYTZHazNUSHkzVDA5dUxONkF4cklvZU5LeTZLb1hzUTFteGM3a29ZbWR1SUMyYzZhVno2Z0FBTmNybUMwcHY4emVvZ0Z6THlLMXViSXBlVmVLUk5xZ043a3F6OXZwWm81dHFkN3ZWZ0RMcER5ak1sTTU5MEw2M054S2xhR2JUVXVLanVJaWJ0WkVuZmxyaTlsb3dHZzdCSGNvZUVETkY2LVlnTkNXNDV0MDBoYjdLazByLXE0?oc=5",
+   "t": 1796260510
+  },
+  {
+   "src": "Morningstar",
+   "cat": "us",
+   "title": "Kubota Corp | 6326 | Stock",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aTzZwUFUzc09sRlBNN0VNQmxXX29GMzNkTDI5TVQtYmNWaC1pQnpZbFl2bUIyRVJydkFfZHRKNFJQSmpfcmZ4WkdUV0pTY2lWWVRjZkdiNF9XVUtuTDVleEFZYXVUSC10ckkyd3hJTzBkc1lUckxCcjBwSmw?oc=5",
+   "t": 1796258387
+  },
+  {
+   "src": "富途牛牛",
+   "cat": "us",
+   "title": "科技股”巨震“過後 貝萊德再次上調美股評級！",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSkpmVHNtWElJTHYwMUxOb1BMSUpKMUp5RGtZYWlxVU1mU245UG83Z19wc0kwNVZ3VkdBYWl6cUw0RVhzdy1QWGFxVGtsNDJaemVkSktmRlFaV1VnSWtkNDl5WFJRNW1uNkNBcWFLNU51Q1NWazBYVFVxWkpKc0tYYWJPVnhYaEUwNUFjbVBSdVFhcWZLcjhobnZfSUtCOUM4NTUtTmlFLXI?oc=5",
+   "t": 1796217835
+  },
+  {
+   "src": "富途牛牛",
+   "cat": "us",
+   "title": "美股收盤| 納指、標普500指數三連漲，道指日線六連漲；AI交易持續回暖，AMD漲超8%，英特爾漲超5%；美債收益率重返5%，地緣風險推升油價近5%",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPamJ4NEpjOGtnMUcxYUlyTFNkSUt3RGdLSXhhMVNrdkNId09YQzBnTmwyMV9uWmtHQVk4ajhIclBQZUZoY1doNk9JbloxSVlBNDJ2ME82UWM3Qkh6Mk8yZ0t4TU5NQk9oMzZxdnVCajZCYzBrQ2w0aDEtaXRYWm0xX3BCR2R0VUZMR25iaFBfelVtdw?oc=5",
+   "t": 1796165659
+  }
+ ]
+}
